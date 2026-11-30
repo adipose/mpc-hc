@@ -996,8 +996,10 @@ int CSubtitleController::SetupSubtitleStreams()
                 LCID lcid = 0;
                 int rating = 0;
                 if (pSSF) {
-                    DWORD dwFlags, dwGroup = 2;
-                    pSSF->Info(j, nullptr, &dwFlags, &lcid, &dwGroup, &pName, nullptr, nullptr);
+                    DWORD dwFlags = 0, dwGroup = 2;
+                    if (FAILED(pSSF->Info(j, nullptr, &dwFlags, &lcid, &dwGroup, &pName, nullptr, nullptr))) {
+                        continue;
+                    }
                     if (dwGroup != 2) { // If the track isn't a subtitle track, we skip it
                         continue;
                     } else if (dwFlags & (AMSTREAMSELECTINFO_ENABLED | AMSTREAMSELECTINFO_EXCLUSIVE)) {
@@ -2074,29 +2076,8 @@ int CSubtitleController::GetCurrentSubtitleTrackIdx(CString *pstrName)
                 idx += pSubStream->GetStreamCount();
             }
         }
-    } else if (m_graph.m_pSplitterSS) {
-        DWORD cStreams;
-        if (SUCCEEDED(m_graph.m_pSplitterSS->Count(&cStreams))) {
-            int idx = 0;
-            for (int i = 0; i < (int)cStreams; i++) {
-                DWORD dwFlags, dwGroup;
-                CComHeapPtr<WCHAR> pszName;
-
-                if (FAILED(m_graph.m_pSplitterSS->Info(i, nullptr, &dwFlags, nullptr, &dwGroup, &pszName, nullptr, nullptr)))
-                    continue;
-
-                if (dwGroup != 2)
-                    continue;
-
-                if (dwFlags & (AMSTREAMSELECTINFO_ENABLED | AMSTREAMSELECTINFO_EXCLUSIVE)) {
-                    if (pstrName)
-                        *pstrName = pszName;
-                    return idx;
-                }
-
-                idx++;
-            }
-        }
+    } else {
+        return m_graph.GetEnabledNavStream(2, pstrName);
     }
 
     return -1;
