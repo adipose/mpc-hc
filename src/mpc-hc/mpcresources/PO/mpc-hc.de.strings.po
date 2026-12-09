@@ -2165,7 +2165,7 @@ msgstr "Geschwindigkeit verringern"
 
 msgctxt "IDS_AG_RESET_RATE"
 msgid "Reset Rate"
-msgstr "Tempo zurücksetzen"
+msgstr "Geschwindigkeit zurücksetzen"
 
 msgctxt "IDS_MPLAYERC_21"
 msgid "Audio Delay +10 ms"
