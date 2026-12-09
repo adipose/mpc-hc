@@ -661,7 +661,7 @@ msgstr "Geschwindigkeit e&rhöhen"
 
 msgctxt "ID_PLAY_RESETRATE"
 msgid "R&eset Rate"
-msgstr "Tempo &zurücksetzen"
+msgstr "Geschwindigkeit &zurücksetzen"
 
 msgctxt "ID_FILTERS"
 msgid "&Filters"
