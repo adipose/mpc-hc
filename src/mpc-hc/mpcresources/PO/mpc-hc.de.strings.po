@@ -3281,7 +3281,7 @@ msgstr "Pixel:"
 
 msgctxt "IDS_TEXTFILE_ENC"
 msgid "Encoding:"
-msgstr "Encoding:"
+msgstr "Kodierung:"
 
 msgctxt "IDS_AG_ZOOM_25"
 msgid "Zoom 25%"
