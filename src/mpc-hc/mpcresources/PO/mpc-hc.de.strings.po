@@ -1362,7 +1362,7 @@ msgid ""
 " may vary)"
 msgstr ""
 "Dauer der Mediendatei beim Hinzufügen zur Wiedergabeliste laden (verwendet "
-"MediaInfo und die Ergebnisse können variieren)"
+"MediaInfo - die Ergebnisse können variieren)"
 
 msgctxt "IDS_TIMER_SHOW_PERCENTAGE"
 msgid "Show percentage"
