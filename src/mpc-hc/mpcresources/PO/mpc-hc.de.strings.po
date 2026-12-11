@@ -5030,7 +5030,8 @@ msgstr "Aktuelle A-B Wiederholungsmarken in Statusleiste anzeigen."
 
 msgctxt "IDS_PPAGEADVANCED_SHOW_VIDEOINFO_STATUSBAR"
 msgid "Display video info (codec name, resolution) in status bar."
-msgstr "Videoinformationen (Codecname, Auflösung) in Statusleiste anzeigen."
+msgstr ""
+"Videoinformationen (Codecname und Auflösung) in Statusleiste anzeigen."
 
 msgctxt "IDS_PPAGEADVANCED_PAUSE_WHILE_DRAGGING_SEEKBAR"
 msgid "Pause playback while dragging the seekbar."
