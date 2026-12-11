@@ -1986,7 +1986,7 @@ msgstr "Bei Größenänderung begrenzen"
 
 msgctxt "IDD_PPAGETHEME_IDC_CHECK9"
 msgid "Snap to desktop edges"
-msgstr "An den Kanten des Desktops einrasten"
+msgstr "An den Rändern des Desktops andocken"
 
 msgctxt "IDD_PPAGETHEME_IDC_CHECK10"
 msgid "Hide Windowed Controls"
