@@ -5205,7 +5205,7 @@ msgstr "Geräte-Puffer:"
 
 msgctxt "IDS_ARS_STATUS"
 msgid "Status"
-msgstr "Statusleiste"
+msgstr "Status"
 
 msgctxt "IDS_ARS_DEVICE"
 msgid "Device:"
