@@ -165,7 +165,7 @@ msgstr "На в&есь екран"
 
 msgctxt "POPUP"
 msgid "&Zoom"
-msgstr "Масштабування"
+msgstr "&Масштабування"
 
 msgctxt "ID_VIEW_ZOOM_25"
 msgid "&25%"
