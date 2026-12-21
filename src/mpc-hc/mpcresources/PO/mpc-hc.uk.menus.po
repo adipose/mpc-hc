@@ -161,7 +161,7 @@ msgstr "К&ористувацький"
 
 msgctxt "ID_VIEW_FULLSCREEN"
 msgid "F&ull Screen"
-msgstr "На весь екран"
+msgstr "На в&есь екран"
 
 msgctxt "POPUP"
 msgid "&Zoom"
