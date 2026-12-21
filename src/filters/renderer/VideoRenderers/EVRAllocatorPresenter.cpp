@@ -716,7 +716,7 @@ bool CEVRAllocatorPresenter::InputPinIsHLGNow()
 HRESULT CEVRAllocatorPresenter::CreateOptimalOutputType(IMFMediaType* pMixerProposedType, IMFMediaType* pMixerInputType, IMFMediaType** ppType)
 {
     HRESULT hr;
-    IMFMediaType* pOptimalMediaType;
+    CComPtr<IMFMediaType> pOptimalMediaType;
 
     CHECK_HR(fnMFCreateMediaType(&pOptimalMediaType));
     CHECK_HR(pMixerProposedType->CopyAllItems(pOptimalMediaType));
@@ -797,8 +797,7 @@ HRESULT CEVRAllocatorPresenter::CreateOptimalOutputType(IMFMediaType* pMixerProp
         }
     }
 
-    *ppType = pOptimalMediaType;
-    (*ppType)->AddRef();
+    *ppType = pOptimalMediaType.Detach();
 
     return hr;
 }
@@ -2695,7 +2694,7 @@ void CEVRAllocatorPresenter::OnResetDevice()
     m_pD3DManager->ResetDevice(m_pD3DDev, m_nResetToken);
 
     // Not necessary, but Microsoft documentation say Presenter should send this message...
-    if (m_pSink) {
+    if (m_pSink && !m_bIsPreview) {
         m_pSink->Notify(EC_DISPLAY_CHANGED, 0, 0);
     }
 }

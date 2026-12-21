@@ -384,7 +384,7 @@ static CStringW UnicodeSSAToMBCS(CStringW str, DWORD CharSet)
     return ret;
 }
 
-static CStringW MBCSSSAToUnicode(CStringW str, int CharSet)
+CStringW MBCSSSAToUnicode(CStringW str, int CharSet)
 {
     CStringW ret;
     int OrgCharSet = CharSet;
@@ -1473,15 +1473,13 @@ static bool OpenSami(CTextFile* file, CSimpleTextSubtitle& ret, int CharSet)
             if ((i = ubuff.Find(L"<SYNC START=")) >= 0) {
                 int time = 0;
 
-                for (i = 12; i < ubuff.GetLength(); i++) {
-                    if (ubuff[i] != '>' && ubuff[i] != 'M') {
-                        if (iswdigit(ubuff[i])) {
-                            time *= 10;
-                            time += ubuff[i] - 0x30;
-                        }
-                    } else {
-                        break;
-                    }
+                i += 12; // length of "<SYNC START="
+                if (i < ubuff.GetLength() && (ubuff[i] == '"' || ubuff[i] == '\'')) {
+                    i++;
+                }
+                // 9 digits keep the value well inside an int
+                for (int digits = 0; i < ubuff.GetLength() && iswdigit(ubuff[i]) && digits < 9; i++, digits++) {
+                    time = time * 10 + (ubuff[i] - L'0');
                 }
 
                 ret.Add(
@@ -2402,6 +2400,7 @@ CSimpleTextSubtitle::CSimpleTextSubtitle()
     , m_ePARCompensationType(EPCTDisabled)
     , m_dPARCompensation(1.0)
     , m_SubRendererSettings(GetSubRendererSettings())
+    , event_param(0b101111111011)
     , overrideANSICharset(0)
 #if USE_LIBASS
     , m_LibassContext(this)
@@ -2447,6 +2446,7 @@ void CSimpleTextSubtitle::Copy(CSimpleTextSubtitle& sts)
         m_bUsingPlayerDefaultStyle = sts.m_bUsingPlayerDefaultStyle;
         m_provider = sts.m_provider;
         m_eHearingImpaired = sts.m_eHearingImpaired;
+        event_param = sts.event_param;
         CopyStyles(sts.m_styles);
         m_segments.Copy(sts.m_segments);
         __super::Copy(sts);
@@ -2536,6 +2536,7 @@ void CSimpleTextSubtitle::Empty()
     m_storageRes = CSize(0, 0);
     m_playRes = CSize(0, 0);
     m_layoutRes = CSize(0, 0);
+    event_param = 0b101111111011;
     m_styles.Free();
     m_segments.RemoveAll();
     RemoveAll();
@@ -3084,12 +3085,17 @@ bool CSimpleTextSubtitle::GetStyle(CString styleName, STSStyle& stss)
     return true;
 }
 
-int CSimpleTextSubtitle::GetCharSet(int charSet)
+int ResolveANSICharSet(int charSet, int overrideANSICharset)
 {
     if (overrideANSICharset >= DEFAULT_CHARSET && (charSet == DEFAULT_CHARSET || charSet == ANSI_CHARSET)) {
         return overrideANSICharset;
     }
     return charSet;
+}
+
+int CSimpleTextSubtitle::GetCharSet(int charSet)
+{
+    return ResolveANSICharSet(charSet, overrideANSICharset);
 }
 
 int CSimpleTextSubtitle::GetStyleCharSet(int i)
