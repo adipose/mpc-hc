@@ -502,7 +502,7 @@ msgstr "&Zrcadlit"
 
 msgctxt "ID_VIEW_RESET"
 msgid "Re&set"
-msgstr "Výchozí"
+msgstr "Výc&hozí"
 
 msgctxt "POPUP"
 msgid "On &Top"
