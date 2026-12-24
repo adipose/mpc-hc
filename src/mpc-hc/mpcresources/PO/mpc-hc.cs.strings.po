@@ -3023,7 +3023,7 @@ msgstr "Neznámý typ souboru"
 
 msgctxt "IDS_MAINFRM_92"
 msgid "Unsupported stream"
-msgstr "Nepodporovaný proud"
+msgstr "Nepodporovaný datový proud"
 
 msgctxt "IDS_MAINFRM_93"
 msgid "Cannot find DVD directory"
