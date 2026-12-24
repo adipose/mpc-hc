@@ -462,7 +462,7 @@ msgstr "Zvětšit výš&ku"
 
 msgctxt "ID_VIEW_DECHEIGHT"
 msgid "Decre&ase Height"
-msgstr "Zmenšit výšku"
+msgstr "Zmenšit výšk&u"
 
 msgctxt "ID_PANSCAN_MOVERIGHT"
 msgid "Move &Right"
