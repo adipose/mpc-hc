@@ -262,7 +262,7 @@ msgstr "&Správa barev"
 
 msgctxt "ID_VIEW_CM_ENABLE"
 msgid "&Enable"
-msgstr "Povolit"
+msgstr "&Povolit"
 
 msgctxt "POPUP"
 msgid "&Input Type"
