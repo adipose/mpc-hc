@@ -562,7 +562,7 @@ msgstr "Seznam sto&p"
 
 msgctxt "ID_PLAY_REPEAT_AB"
 msgid "A-B (&Reset)"
-msgstr "A-B (&Reset)"
+msgstr "A-B (&Zrušit)"
 
 msgctxt "ID_PLAY_REPEAT_AB_MARK_A"
 msgid "A-B (Mark &A)"
