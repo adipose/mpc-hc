@@ -1453,7 +1453,7 @@ msgstr "全画面表示でファイルを開く"
 
 msgctxt "IDD_PPAGEFULLSCREEN_IDC_CHECK7"
 msgid "Allow separate control window"
-msgstr "個別の制御ウィンドウを許可する"
+msgstr "個別のコントロールウィンドウを許可する"
 
 msgctxt "IDD_PPAGEFULLSCREEN_IDC_CHECK5"
 msgid "Exit fullscreen at the end of playback"
