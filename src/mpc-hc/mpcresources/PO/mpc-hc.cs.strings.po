@@ -551,7 +551,7 @@ msgstr "Možnosti"
 
 msgctxt "IDS_SHADERS_SELECT"
 msgid "&Select Shaders..."
-msgstr "Vybrat shadery..."
+msgstr "&Vybrat shadery..."
 
 msgctxt "IDS_SHADERS_DEBUG"
 msgid "&Debug Shaders..."
