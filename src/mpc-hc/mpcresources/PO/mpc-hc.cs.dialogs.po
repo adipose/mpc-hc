@@ -676,7 +676,7 @@ msgid ""
 "only one item in playlist"
 msgstr ""
 "Pokud je v seznamu stop jen jedna položka, otevřít pomocí příkazů 'Skočit "
-"zpět/vpřed' předchozí/následující soubor v adresáři"
+"zpět/vpřed' předchozí/následující soubor ve složce"
 
 msgctxt "IDD_PPAGETWEAKS_IDC_FASTSEEK_CHECK"
 msgid "Fast seek (on keyframe)"
