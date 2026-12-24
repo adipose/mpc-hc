@@ -3316,7 +3316,7 @@ msgstr "Přiblížit 2"
 
 msgctxt "IDS_AG_VIDFRM_SWITCHZOOM"
 msgid "Video Frame Switch Zoom"
-msgstr "Přepni přiblížení videa"
+msgstr "Přepnout přiblížení videa"
 
 msgctxt "IDS_ENABLE_ALL_FILTERS"
 msgid "&Enable all filters"
