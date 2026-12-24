@@ -1081,7 +1081,7 @@ msgid ""
 msgstr ""
 "Pro zobrazení vložených zdrojů v prohlížeči musíte povolit webové rozhraní.\n"
 "\n"
-"Tlačítko \"Uložit jako\" použijte pokud chcete informace pouze uložit."
+"Tlačítko \"Uložit jako\" použijte, pokud chcete informace pouze uložit."
 
 msgctxt "IDS_SUBTITLES_DOWNLOAD"
 msgid "Download Subtitles..."
