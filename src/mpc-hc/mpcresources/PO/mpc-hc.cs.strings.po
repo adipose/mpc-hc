@@ -195,7 +195,7 @@ msgstr "Nikdy"
 
 msgctxt "IDS_PPAGE_CAPTURE_FG1"
 msgid "Only when switching different video types"
-msgstr "Pouze při přepínání různých video typů"
+msgstr "Pouze při přepínání mezi různými typy videa"
 
 msgctxt "IDS_PPAGE_CAPTURE_FG2"
 msgid "Always (default)"
@@ -225,7 +225,7 @@ msgstr ""
 
 msgctxt "IDS_PPAGE_CAPTURE_SFG1"
 msgid "Only when switching different video types"
-msgstr "Pouze při přepínání různých video typů"
+msgstr "Pouze při přepínání mezi různými typy videa"
 
 msgctxt "IDS_PPAGE_CAPTURE_SFG2"
 msgid "Always (may be required by some devices)"
