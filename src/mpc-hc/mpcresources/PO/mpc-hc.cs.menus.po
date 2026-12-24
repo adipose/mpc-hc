@@ -270,7 +270,7 @@ msgstr "&Typ vstupu"
 
 msgctxt "ID_VIEW_CM_INPUT_AUTO"
 msgid "&Auto-Detect"
-msgstr "Detekovat automaticky"
+msgstr "&Detekovat automaticky"
 
 msgctxt "ID_VIEW_CM_INPUT_HDTV"
 msgid "&HDTV"
