@@ -3216,11 +3216,11 @@ msgstr "Přiblížení 50 %"
 
 msgctxt "IDS_AG_ZOOM_100"
 msgid "Zoom 100%"
-msgstr "Přiblížení 100%"
+msgstr "Přiblížení 100 %"
 
 msgctxt "IDS_AG_ZOOM_200"
 msgid "Zoom 200%"
-msgstr "Přiblížení 200%"
+msgstr "Přiblížení 200 %"
 
 msgctxt "IDS_AG_NEXT_AR_PRESET"
 msgid "Next AR Preset"
