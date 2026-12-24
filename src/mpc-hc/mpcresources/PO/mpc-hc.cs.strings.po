@@ -515,7 +515,7 @@ msgstr "&Duplikovat"
 
 msgctxt "IDS_SUBRESYNC_RESET"
 msgid "&Reset"
-msgstr "Výchozí"
+msgstr "&Výchozí"
 
 msgctxt "IDS_SUBRESYNC_ORIGINAL"
 msgid "&Original"
