@@ -4535,7 +4535,7 @@ msgstr "/device\t\tOtevře výchozí video zařízení"
 
 msgctxt "IDS_CMD_OPEN"
 msgid "/open\t\tOpen the file, don't automatically start playback"
-msgstr "/open\t\tNačte soubor, ale nespustí přehrávání"
+msgstr "/open\t\tOtevře soubor, ale automaticky nespustí přehrávání"
 
 msgctxt "IDS_CMD_PLAY"
 msgid "/play\t\tStart playing the file as soon the player is launched"
