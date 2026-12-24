@@ -2856,7 +2856,7 @@ msgstr "縦横比：%ld:%ld"
 
 msgctxt "IDS_MAINFRM_69"
 msgid "Aspect Ratio: Default (DAR)"
-msgstr "縦横比：標準（DAR）"
+msgstr "縦横比：既定（DAR）"
 
 msgctxt "IDS_MAINFRM_70"
 msgid "Audio delay: %I64d ms"
