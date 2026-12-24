@@ -531,7 +531,7 @@ msgstr "&Upravit"
 
 msgctxt "IDS_SUBRESYNC_YES"
 msgid "&Yes"
-msgstr "Ano"
+msgstr "&Ano"
 
 msgctxt "IDS_SUBRESYNC_NO"
 msgid "&No"
