@@ -3243,11 +3243,11 @@ msgstr "Zrcadlit video svisle (X+)"
 
 msgctxt "IDS_TIME_TOOLTIP_ABOVE"
 msgid "Above seekbar"
-msgstr "Nad panelem hledání"
+msgstr "Nad posuvníkem"
 
 msgctxt "IDS_TIME_TOOLTIP_BELOW"
 msgid "Below seekbar"
-msgstr "Pod panelem hledání"
+msgstr "Pod posuvníkem"
 
 msgctxt "IDS_VIDEO_STREAM"
 msgid "Video: %s"
