@@ -2257,7 +2257,7 @@ msgstr "OSD: Zobrazit statistiku rendereru"
 
 msgctxt "IDS_OSD_RESET_RENDERER_STATS"
 msgid "OSD: Reset Renderer Statistics"
-msgstr "OSD: Obnovit statistiku rendereru"
+msgstr "OSD: Vynulovat statistiky rendereru"
 
 msgctxt "IDD_PPAGESUBMISC"
 msgid "Subtitles::Misc"
