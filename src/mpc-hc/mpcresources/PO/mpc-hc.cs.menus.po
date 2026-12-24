@@ -398,7 +398,7 @@ msgstr "Přiblížit &2"
 
 msgctxt "ID_VIEW_VF_FROMOUTSIDE"
 msgid "Touch Window From &Outside"
-msgstr "Dotknout se okna zvenčí"
+msgstr "Dot&knout se okna zvenčí"
 
 msgctxt "POPUP"
 msgid "&Aspect Ratio"
