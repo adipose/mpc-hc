@@ -442,7 +442,7 @@ msgstr "Pan a Scan přizpůsobení ob&razu"
 
 msgctxt "ID_VIEW_INCSIZE"
 msgid "&Increase Size"
-msgstr "Zvětšit velikost"
+msgstr "Z&většit velikost"
 
 msgctxt "ID_VIEW_DECSIZE"
 msgid "&Decrease Size"
