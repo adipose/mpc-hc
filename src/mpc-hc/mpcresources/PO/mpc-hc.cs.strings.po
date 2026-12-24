@@ -1117,7 +1117,7 @@ msgstr "Nepodařilo se nalézt všechny díly archivu"
 
 msgctxt "IDC_FULLSCREEN_MONITOR_CHECK"
 msgid "Reduces tearing but prevents the toolbar from being shown."
-msgstr "Omezí trhání, ale nebude možné zobrazovat nabídky."
+msgstr "Omezí trhání, ale znemožní zobrazení nástrojové lišty."
 
 msgctxt "IDC_DSVMR9ALTERNATIVEVSYNC"
 msgid "Reduces tearing by bypassing the default VSync built into D3D."
