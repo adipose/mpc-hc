@@ -535,7 +535,7 @@ msgstr "&Ano"
 
 msgctxt "IDS_SUBRESYNC_NO"
 msgid "&No"
-msgstr "Ne"
+msgstr "&Ne"
 
 msgctxt "IDS_SUBRESYNC_DECREASE"
 msgid "&Decrease"
