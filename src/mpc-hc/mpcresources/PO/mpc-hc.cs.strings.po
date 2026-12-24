@@ -2277,7 +2277,7 @@ msgstr "Zobrazit titul&ek a nabídky"
 
 msgctxt "IDS_VIEW_HIDEMENU"
 msgid "Hide &Menu"
-msgstr "Skrýt nabídku"
+msgstr "Skrýt na&bídku"
 
 msgctxt "IDD_PPAGEADVANCED"
 msgid "Advanced"
