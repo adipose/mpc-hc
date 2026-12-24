@@ -406,7 +406,7 @@ msgstr "Po&měr stran"
 
 msgctxt "ID_ASPECTRATIO_DAR"
 msgid "&Default (DAR)"
-msgstr "Výchozí (DAR)"
+msgstr "&Výchozí (DAR)"
 
 msgctxt "ID_ASPECTRATIO_4_3"
 msgid "&4:3"
