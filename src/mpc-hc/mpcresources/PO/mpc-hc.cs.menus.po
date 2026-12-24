@@ -658,7 +658,7 @@ msgstr "Z&rychlit přehrávání"
 
 msgctxt "ID_PLAY_RESETRATE"
 msgid "R&eset Rate"
-msgstr "Výchozí rychlost"
+msgstr "Vý&chozí rychlost"
 
 msgctxt "ID_FILTERS"
 msgid "&Filters"
