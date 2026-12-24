@@ -770,7 +770,7 @@ msgstr "&Hlavní nabídka"
 
 msgctxt "ID_NAVIGATE_SUBPICTUREMENU"
 msgid "&Subtitle Menu"
-msgstr "Nabídka titulků"
+msgstr "Nabídka &titulků"
 
 msgctxt "ID_NAVIGATE_AUDIOMENU"
 msgid "&Audio Menu"
