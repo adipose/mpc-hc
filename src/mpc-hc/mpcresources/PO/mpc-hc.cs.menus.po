@@ -694,7 +694,7 @@ msgstr "&Hlasitost"
 
 msgctxt "ID_VOLUME_UP"
 msgid "&Up"
-msgstr "Zvýšit"
+msgstr "&Zvýšit"
 
 msgctxt "ID_VOLUME_DOWN"
 msgid "&Down"
