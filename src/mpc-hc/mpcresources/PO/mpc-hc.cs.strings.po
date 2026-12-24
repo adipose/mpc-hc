@@ -2100,7 +2100,7 @@ msgstr "Miniatury úspěšně uloženy"
 
 msgctxt "IDS_MENU_VIDEO_STREAM"
 msgid "Vide&o Track"
-msgstr "&Video stopa"
+msgstr "Obrazo&vá stopa"
 
 msgctxt "IDS_MENU_VIDEO_ANGLE"
 msgid "Video Ang&le"
