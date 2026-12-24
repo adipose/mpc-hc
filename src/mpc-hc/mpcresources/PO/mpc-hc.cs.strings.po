@@ -2072,7 +2072,7 @@ msgstr "Zobrazit při pohybu myši, skrýt za:"
 
 msgctxt "IDS_PPAGEFULLSCREEN_SHOHHOVERED"
 msgid "Show when hovering control, hide after:"
-msgstr "Zobrazit pokud je myš nad lištou, skrýt za:"
+msgstr "Zobrazit při najetí na ovládací prvek, skrýt za:"
 
 msgctxt "IDS_MAINFRM_PRE_SHADERS_FAILED"
 msgid "Failed to set pre-resize shaders"
