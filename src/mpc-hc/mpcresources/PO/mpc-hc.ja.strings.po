@@ -352,7 +352,7 @@ msgid ""
 msgstr ""
 "アイコンライブラリ「mpciconlib.dll」が見つかりません。\n"
 "ファイルの関連付けにはプレーヤーの既定のアイコンが使用されます。\n"
-"「mpciconlib.dll」を取得するには、MPC-HCを再インストールしてください。"
+"「mpciconlib.dll」を復元するには、MPC-HCを再インストールしてください。"
 
 msgctxt "IDS_SUBDL_DLG_FILENAME_COL"
 msgid "File"
