@@ -3210,7 +3210,7 @@ msgstr "ピクセル："
 
 msgctxt "IDS_TEXTFILE_ENC"
 msgid "Encoding:"
-msgstr "エンコーディング："
+msgstr "文字コード："
 
 msgctxt "IDS_AG_ZOOM_25"
 msgid "Zoom 25%"
