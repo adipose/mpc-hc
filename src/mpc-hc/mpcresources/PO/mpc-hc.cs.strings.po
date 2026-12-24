@@ -4921,7 +4921,7 @@ msgstr "Zapnout/vypnout přepsání všech stylů titulků"
 
 msgctxt "IDS_PPAGEADVANCED_LOOP_FOLDER_NEXT_FILE"
 msgid "Loop back to first file in folder after playing the last file."
-msgstr "Po přehrání posledního souboru v adresáři začne přehrávat od prvního."
+msgstr "Po přehrání posledního souboru ve složce začne přehrávat od prvního."
 
 msgctxt "IDS_PPAGEADVANCED_FULLSCREEN_DELAY"
 msgid "Delay before showing fullscreen video, to prevent visual glitches."
