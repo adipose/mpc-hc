@@ -69,7 +69,7 @@ msgstr "Soubor"
 
 msgctxt "IDS_SUB_OVERRIDE_DEFAULT_STYLE"
 msgid "Override Default Style"
-msgstr "Změnit výchozí styl"
+msgstr "Přepsat výchozí styl"
 
 msgctxt "IDS_SUB_OVERRIDE_ALL_STYLES"
 msgid "Override All Styles"
@@ -5145,7 +5145,7 @@ msgstr ""
 
 msgctxt "IDS_FILTER_RESET_SETTINGS"
 msgid "Reset"
-msgstr "Reset"
+msgstr "Obnovit výchozí"
 
 msgctxt "IDS_ARS_WASAPI_MODE"
 msgid "WASAPI mode:"
