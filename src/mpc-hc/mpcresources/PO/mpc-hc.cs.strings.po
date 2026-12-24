@@ -3235,7 +3235,7 @@ msgstr "Dotknout se okna zvenčí"
 
 msgctxt "IDS_AG_PNS_RESET"
 msgid "Video Frame Reset"
-msgstr "Resetovat pozici videa"
+msgstr "Obnovit výřez videa"
 
 msgctxt "IDS_AG_PNS_ROTATEX_P"
 msgid "Video Frame Rotate X+"
@@ -4914,7 +4914,7 @@ msgstr "&Pokračovat"
 
 msgctxt "IDS_AG_TOGGLE_DEFAULT_SUBTITLE_STYLE"
 msgid "Toggle Override Default Style"
-msgstr "Zobrazit/Skrýt Změnit výchozí styl"
+msgstr "Zapnout/vypnout přepsání výchozího stylu"
 
 msgctxt "IDS_AG_TOGGLE_OVERRIDE_SUBTITLE_STYLES"
 msgid "Toggle Override All Styles"
