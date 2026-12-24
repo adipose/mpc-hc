@@ -4495,7 +4495,7 @@ msgstr "/d3dfs\t\tSpustí vykreslování v D3D fullscreen režimu"
 
 msgctxt "IDS_CMD_SUB"
 msgid "/sub \"subname\"\tLoad an additional subtitle file"
-msgstr "/sub \"soubor\"\tNačte soubor s titulky"
+msgstr "/sub \"soubor\"\tNačte další soubor s titulky"
 
 msgctxt "IDS_CMD_FILTER"
 msgid ""
