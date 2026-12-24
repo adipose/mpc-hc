@@ -1489,7 +1489,7 @@ msgstr "Přiblížit na ultra širokoúhlou obrazovku,%.3f,%.3f,%.3f,%.3f"
 
 msgctxt "IDS_PLAYLIST_HIDEFS"
 msgid "&Hide on Fullscreen"
-msgstr "Skrýt v režimu na celou obrazovku"
+msgstr "Skrýt v režimu na &celou obrazovku"
 
 msgctxt "IDS_PLAYLIST_POSITION"
 msgid "&Position"
