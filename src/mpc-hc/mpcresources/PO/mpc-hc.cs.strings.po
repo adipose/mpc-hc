@@ -2265,7 +2265,7 @@ msgstr "Titulky::Ostatní"
 
 msgctxt "IDS_VIEW_BORDERLESS"
 msgid "Hide &borders"
-msgstr "Skrýt okraje"
+msgstr "Skrýt okraj&e"
 
 msgctxt "IDS_VIEW_FRAMEONLY"
 msgid "Fra&me Only"
