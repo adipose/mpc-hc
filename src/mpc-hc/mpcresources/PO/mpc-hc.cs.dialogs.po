@@ -1244,7 +1244,7 @@ msgstr "Obnovit výchozí"
 
 msgctxt "IDD_PPAGEMISC_IDC_EXPORT_KEYS"
 msgid "Export keys"
-msgstr "Export. kláv. zkratky"
+msgstr "Exportovat zkratky"
 
 msgctxt "IDD_PPAGEMISC_IDC_EXPORT_SETTINGS"
 msgid "Export"
