@@ -2001,7 +2001,7 @@ msgstr "統計情報"
 
 msgctxt "IDD_RAR_ENTRY_SELECTOR_CAPTION"
 msgid "Select Media from RAR"
-msgstr "RARからメディアを選択する"
+msgstr "RARからメディアを選択"
 
 msgctxt "IDD_RAR_ENTRY_SELECTOR_IDOK"
 msgid "Select"
