@@ -5377,7 +5377,7 @@ msgctxt "IDS_PPAGEADVANCED_SUB_GLYPH_CACHE_MB"
 msgid ""
 "Subtitle glyph cache limit in MB. The internal subtitle renderer's cache "
 "grows up to this limit on scripts that need it."
-msgstr "字幕グリフのキャッシュ上限値（MB）。内部字幕レンダラーのキャッシュは、必要なスクリプトに応じてこの上限値まで拡張されます。"
+msgstr "字幕グリフのキャッシュ上限値（MB）。容量を必要とするスクリプトでは、内部字幕レンダラーのキャッシュがこの上限値まで拡張されます。"
 
 msgctxt "IDS_AUDIO_BOOST_WARNING"
 msgid ""
