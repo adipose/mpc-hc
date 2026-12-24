@@ -370,7 +370,7 @@ msgstr "Snímek v&idea"
 
 msgctxt "ID_VIEW_VF_HALF"
 msgid "&Half Size"
-msgstr "Poloviční velikost"
+msgstr "&Poloviční velikost"
 
 msgctxt "ID_VIEW_VF_NORMAL"
 msgid "&Normal Size"
