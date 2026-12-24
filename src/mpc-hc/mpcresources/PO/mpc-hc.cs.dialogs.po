@@ -499,7 +499,7 @@ msgstr "Vypisovat podrobné informace o chybějících kodecích"
 
 msgctxt "IDD_PPAGEPLAYBACK_IDC_CHECK2"
 msgid "Auto-load audio files"
-msgstr "Automaticky načíst zvukové stopy"
+msgstr "Automaticky načítat zvukové soubory"
 
 msgctxt "IDD_PPAGESUBTITLES_IDC_CHECK3"
 msgid "Override placement"
