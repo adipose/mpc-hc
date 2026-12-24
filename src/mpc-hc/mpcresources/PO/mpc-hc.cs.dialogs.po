@@ -1540,7 +1540,7 @@ msgstr "Nenačítat vložené titulky"
 
 msgctxt "IDD_PPAGESUBMISC_IDC_STATIC"
 msgid "Autoload paths"
-msgstr "Místa pro automatické načítání"
+msgstr "Cesty pro automatické načítání"
 
 msgctxt "IDD_PPAGESUBMISC_IDC_BUTTON1"
 msgid "Reset"
