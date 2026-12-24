@@ -503,7 +503,7 @@ msgstr "&Seřadit"
 
 msgctxt "IDS_SUBRESYNC_SEPARATOR"
 msgid "&Separator"
-msgstr "Oddělovač"
+msgstr "Oddě&lovač"
 
 msgctxt "IDS_SUBRESYNC_DELETE"
 msgid "&Delete"
