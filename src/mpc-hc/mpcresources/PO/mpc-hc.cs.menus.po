@@ -310,7 +310,7 @@ msgstr "&Percepční"
 
 msgctxt "ID_VIEW_CM_INTENT_RELATIVECOLORIMETRIC"
 msgid "&Relative Colorimetric"
-msgstr "Relativní kolorimetrické"
+msgstr "&Relativní kolorimetrické"
 
 msgctxt "ID_VIEW_CM_INTENT_SATURATION"
 msgid "&Saturation"
