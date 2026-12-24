@@ -73,7 +73,7 @@ msgstr "Přepsat výchozí styl"
 
 msgctxt "IDS_SUB_OVERRIDE_ALL_STYLES"
 msgid "Override All Styles"
-msgstr "Změnit všechny styly"
+msgstr "Přepsat všechny styly"
 
 msgctxt "IDS_PLAY_LOOPMODE_PLAYLIST"
 msgid "Playlist"
