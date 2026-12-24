@@ -495,7 +495,7 @@ msgstr "Ná&hodně"
 
 msgctxt "IDS_PLAYLIST_RESTORE"
 msgid "R&estore"
-msgstr "Výchozí"
+msgstr "&Výchozí"
 
 msgctxt "IDS_PLAYLIST_SORT"
 msgid "&Sort"
