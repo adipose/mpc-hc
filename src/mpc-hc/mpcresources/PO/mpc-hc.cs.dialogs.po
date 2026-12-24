@@ -912,7 +912,7 @@ msgstr "Zavřít"
 
 msgctxt "IDD_SAVE_DLG_CAPTION"
 msgid "Saving..."
-msgstr "Ukládám..."
+msgstr "Ukládání..."
 
 msgctxt "IDD_SAVE_DLG_IDCANCEL"
 msgid "Cancel"
