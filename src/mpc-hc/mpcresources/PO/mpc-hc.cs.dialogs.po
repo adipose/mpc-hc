@@ -1990,7 +1990,7 @@ msgstr "Přichytit k okrajům pracovní plochy"
 
 msgctxt "IDD_PPAGETHEME_IDC_CHECK10"
 msgid "Hide Windowed Controls"
-msgstr "Skrýt prvky ovládání"
+msgstr "Skrýt ovládací prvky v okně"
 
 msgctxt "IDD_PPAGETHEME_IDC_STATIC"
 msgid "Windows Integration"
