@@ -1573,7 +1573,7 @@ msgstr "Autor"
 
 msgctxt "IDS_INFOBAR_ALBUM"
 msgid "Album"
-msgstr "Procházet..."
+msgstr "Album"
 
 msgctxt "IDS_INFOBAR_COPYRIGHT"
 msgid "Copyright"
