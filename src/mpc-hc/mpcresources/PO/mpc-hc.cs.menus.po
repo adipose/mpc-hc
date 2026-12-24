@@ -734,7 +734,7 @@ msgstr "&Hibernace"
 
 msgctxt "ID_AFTERPLAYBACK_SHUTDOWN"
 msgid "Shut&down"
-msgstr "Vypnout počítač"
+msgstr "&Vypnout počítač"
 
 msgctxt "ID_AFTERPLAYBACK_LOGOFF"
 msgid "Log &Off"
