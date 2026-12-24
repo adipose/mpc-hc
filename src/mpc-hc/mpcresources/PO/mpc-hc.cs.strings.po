@@ -2779,7 +2779,8 @@ msgstr "Titul: %02d/%02d"
 
 msgctxt "IDS_REALVIDEO_INCOMPATIBLE"
 msgid "Filename contains unsupported characters (use only A-Z, 0-9)"
-msgstr "Název souboru obsahuje neplatné znaky (používejte jen A-Z, 0-9)"
+msgstr ""
+"Název souboru obsahuje nepodporované znaky (používejte pouze A-Z, 0-9)"
 
 msgctxt "IDS_THUMB_ROWNUMBER"
 msgid "Rows:"
