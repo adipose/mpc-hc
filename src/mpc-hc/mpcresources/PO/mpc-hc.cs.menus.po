@@ -738,7 +738,7 @@ msgstr "&Vypnout počítač"
 
 msgctxt "ID_AFTERPLAYBACK_LOGOFF"
 msgid "Log &Off"
-msgstr "Odhlásit uživatele"
+msgstr "Odhlásit uživa&tele"
 
 msgctxt "ID_AFTERPLAYBACK_LOCK"
 msgid "&Lock"
