@@ -491,7 +491,7 @@ msgstr "Seřadit podle data (nej&starší první)"
 
 msgctxt "IDS_PLAYLIST_RANDOMIZE"
 msgid "R&andomize"
-msgstr "Náhodně"
+msgstr "Ná&hodně"
 
 msgctxt "IDS_PLAYLIST_RESTORE"
 msgid "R&estore"
