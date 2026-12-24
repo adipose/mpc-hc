@@ -4328,7 +4328,7 @@ msgstr "/reset\t\tObnoví výchozí nastavení"
 
 msgctxt "IDS_CMD_HELP"
 msgid "/help /h /?\tShow help about command line switches"
-msgstr "/help /h /?\tZobrazí tento dialog"
+msgstr "/help /h /?\tZobrazí nápovědu k přepínačům příkazového řádku"
 
 msgctxt "IDS_PPAGEADVANCED_SCORE"
 msgid ""
