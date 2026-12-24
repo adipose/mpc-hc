@@ -451,7 +451,7 @@ msgstr "&Otevřít"
 
 msgctxt "IDS_PLAYLIST_ADD"
 msgid "A&dd"
-msgstr "Přidat"
+msgstr "&Přidat"
 
 msgctxt "IDS_PLAYLIST_REMOVE"
 msgid "&Remove"
