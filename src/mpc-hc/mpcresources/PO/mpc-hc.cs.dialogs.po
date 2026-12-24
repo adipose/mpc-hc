@@ -1897,7 +1897,7 @@ msgstr "Výška moderního posuvníku:"
 
 msgctxt "IDD_PPAGETHEME_IDC_CHECK2"
 msgid "Show chapter marks on seekbar"
-msgstr "Ukázat kapitoly na posuvníku"
+msgstr "Zobrazit značky kapitol na posuvníku"
 
 msgctxt "IDD_PPAGETHEME_IDC_STATIC"
 msgid "Time on seekbar:"
@@ -1905,7 +1905,7 @@ msgstr "Čas na posuvníku:"
 
 msgctxt "IDD_PPAGETHEME_IDC_STATIC8"
 msgid "Seekbar Hover"
-msgstr "Náhled posuvníku"
+msgstr "Najetí na posuvník"
 
 msgctxt "IDD_PPAGETHEME_IDC_SEEK_PREVIEW"
 msgid "Show video preview"
