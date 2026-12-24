@@ -446,7 +446,7 @@ msgstr "Z&většit velikost"
 
 msgctxt "ID_VIEW_DECSIZE"
 msgid "&Decrease Size"
-msgstr "Zmenšit velikost"
+msgstr "Z&menšit velikost"
 
 msgctxt "ID_VIEW_INCWIDTH"
 msgid "I&ncrease Width"
