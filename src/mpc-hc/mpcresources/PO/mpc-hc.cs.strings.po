@@ -475,11 +475,11 @@ msgstr "&Uložit jako..."
 
 msgctxt "IDS_PLAYLIST_SORTBYLABEL"
 msgid "Sort by &label"
-msgstr "Seřadit podle názvu"
+msgstr "Seřadit podle ná&zvu"
 
 msgctxt "IDS_PLAYLIST_SORTBYPATH"
 msgid "Sort by &path"
-msgstr "Seřadit podle cesty"
+msgstr "Seřadit podle &cesty"
 
 msgctxt "IDS_PLAYLIST_SORTBYDATE_NEWEST"
 msgid "Sort by date (&newest first)"
