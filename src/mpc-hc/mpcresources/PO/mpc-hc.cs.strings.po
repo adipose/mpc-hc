@@ -4479,7 +4479,7 @@ msgstr ""
 
 msgctxt "IDS_CMD_DUB"
 msgid "/dub \"dubname\"\tLoad an additional audio file"
-msgstr "/dub \"soubor\"\tNačte soubor se zvukovou stopou"
+msgstr "/dub \"soubor\"\tNačte další soubor se zvukem"
 
 msgctxt "IDS_CMD_DUBDELAY"
 msgid ""
