@@ -254,7 +254,7 @@ msgstr "&Zakázat kompozici plochy"
 
 msgctxt "ID_VIEW_ENABLEFRAMETIMECORRECTION"
 msgid "Enable Frame Time &Correction"
-msgstr "Povolit opravu času snímků"
+msgstr "Povolit &opravu času snímků"
 
 msgctxt "POPUP"
 msgid "&Color Management"
