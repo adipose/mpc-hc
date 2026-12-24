@@ -374,7 +374,7 @@ msgstr "&Poloviční velikost"
 
 msgctxt "ID_VIEW_VF_NORMAL"
 msgid "&Normal Size"
-msgstr "Standardní velikost"
+msgstr "&Standardní velikost"
 
 msgctxt "ID_VIEW_VF_DOUBLE"
 msgid "&Double Size"
