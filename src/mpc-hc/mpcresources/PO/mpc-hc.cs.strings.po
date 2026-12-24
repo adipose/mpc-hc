@@ -1320,7 +1320,7 @@ msgstr "Ná&hodně"
 
 msgctxt "IDS_PLAYLIST_SHOWFOLDER"
 msgid "Ope&n file location"
-msgstr "Otevřít &umístění souboru"
+msgstr "Otevřít umístění sou&boru"
 
 msgctxt "IDS_CONTROLS_CLOSING"
 msgid "Closing..."
