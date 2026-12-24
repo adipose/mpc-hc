@@ -527,7 +527,7 @@ msgstr "&Aktuální"
 
 msgctxt "IDS_SUBRESYNC_EDIT"
 msgid "&Edit"
-msgstr "Upravit"
+msgstr "&Upravit"
 
 msgctxt "IDS_SUBRESYNC_YES"
 msgid "&Yes"
