@@ -5011,7 +5011,9 @@ msgstr "Zobrazit jazyk audia a titulků ve stavovém řádku"
 
 msgctxt "IDS_PPAGEADVANCED_SHOW_FPS_STATUSBAR"
 msgid "Display current fps and rate in status bar"
-msgstr "Zobrazit snímkovací a obnovovací frekvenci ve stavovém řádku"
+msgstr ""
+"Zobrazit aktuální snímkovou frekvenci a rychlost přehrávání ve stavovém "
+"řádku"
 
 msgctxt "IDS_PPAGEADVANCED_ADD_LANGCODE_WHEN_SAVE_SUBTITLES"
 msgid ""
