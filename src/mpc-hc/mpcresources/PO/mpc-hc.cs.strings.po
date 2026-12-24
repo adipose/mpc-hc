@@ -3331,7 +3331,7 @@ msgstr "První soubor ve složce je již načten."
 
 msgctxt "IDS_LAST_IN_FOLDER"
 msgid "The last file of the folder is already loaded."
-msgstr "Poslední soubor v adresáři je již načten."
+msgstr "Poslední soubor ve složce je již načten."
 
 msgctxt "IDS_FRONT_LEFT"
 msgid "Front Left"
