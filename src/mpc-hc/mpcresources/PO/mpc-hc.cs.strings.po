@@ -1133,7 +1133,9 @@ msgstr "Titulky nejsou načteny nebo je použit nepodporovaný renderer."
 
 msgctxt "IDC_CACHESHADERS"
 msgid "Stores compiled shaders in local AppData to speed up load time."
-msgstr "Pro urychlení načítání uloží zkompilované shadery v adresáři AppData."
+msgstr ""
+"Ukládá zkompilované shadery do místní složky AppData, aby se zkrátila doba "
+"načítání."
 
 msgctxt "IDS_SRC_VTS"
 msgid "Open VTS_xx_0.ifo to load VTS_xx_x.vob files in one piece"
