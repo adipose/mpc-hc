@@ -1794,7 +1794,7 @@ msgstr "Žádná akce"
 
 msgctxt "IDS_AFTER_PLAYBACK_PLAY_NEXT"
 msgid "Play next file in the folder"
-msgstr "Přehrát další soubor v adresáři"
+msgstr "Přehrát další soubor ve složce"
 
 msgctxt "IDS_AFTER_PLAYBACK_REWIND"
 msgid "Rewind current file"
