@@ -507,7 +507,7 @@ msgstr "Oddě&lovač"
 
 msgctxt "IDS_SUBRESYNC_DELETE"
 msgid "&Delete"
-msgstr "Smazat"
+msgstr "&Smazat"
 
 msgctxt "IDS_SUBRESYNC_DUPLICATE"
 msgid "D&uplicate"
