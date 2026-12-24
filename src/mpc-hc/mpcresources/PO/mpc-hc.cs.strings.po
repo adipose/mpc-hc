@@ -2273,7 +2273,7 @@ msgstr "Pouze rámeček s vide&em"
 
 msgctxt "IDS_VIEW_CAPTIONMENU"
 msgid "Sho&w Caption&&Menu"
-msgstr "Zobrazit titulek a nabídky"
+msgstr "Zobrazit titul&ek a nabídky"
 
 msgctxt "IDS_VIEW_HIDEMENU"
 msgid "Hide &Menu"
