@@ -1316,7 +1316,7 @@ msgstr "Uspořádat oblíbené..."
 
 msgctxt "IDS_PLAYLIST_SHUFFLE"
 msgid "Sh&uffle"
-msgstr "Náhodně"
+msgstr "Ná&hodně"
 
 msgctxt "IDS_PLAYLIST_SHOWFOLDER"
 msgid "Ope&n file location"
