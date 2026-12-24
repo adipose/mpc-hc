@@ -455,7 +455,7 @@ msgstr "&Přidat"
 
 msgctxt "IDS_PLAYLIST_REMOVE"
 msgid "&Remove"
-msgstr "Odebrat"
+msgstr "O&debrat"
 
 msgctxt "IDS_PLAYLIST_CLEAR"
 msgid "C&lear"
