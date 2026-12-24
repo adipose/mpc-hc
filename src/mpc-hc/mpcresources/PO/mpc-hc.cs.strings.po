@@ -4396,7 +4396,7 @@ msgstr "Nastavení"
 
 msgctxt "IDS_SUBMENU_RESET"
 msgid "Reset"
-msgstr "Výchozí"
+msgstr "Vymazat"
 
 msgctxt "IDS_SUBMENU_MOVEUP"
 msgid "Move Up"
