@@ -523,7 +523,7 @@ msgstr "&Originální"
 
 msgctxt "IDS_SUBRESYNC_CURRENT"
 msgid "&Current"
-msgstr "Aktuální"
+msgstr "&Aktuální"
 
 msgctxt "IDS_SUBRESYNC_EDIT"
 msgid "&Edit"
