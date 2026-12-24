@@ -197,7 +197,7 @@ msgstr "&Test trhání"
 
 msgctxt "ID_VIEW_DISPLAY_RENDERER_STATS"
 msgid "&Display Statistics"
-msgstr "Zobrazit statistiku"
+msgstr "Zobrazit statisti&ku"
 
 msgctxt "ID_VIEW_OSD_DISPLAY_TIME"
 msgid "Display Current T&ime"
