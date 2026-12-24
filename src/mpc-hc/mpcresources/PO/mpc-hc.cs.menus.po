@@ -237,7 +237,7 @@ msgstr "10bitový RGB &výstup"
 
 msgctxt "ID_VIEW_FORCEINPUTHIGHCOLORRESOLUTION"
 msgid "Force 10-bit RGB &Input"
-msgstr "Vynutit 10bitový RGB vstup"
+msgstr "Vynutit 10bitový RGB v&stup"
 
 msgctxt "ID_VIEW_FULLFLOATINGPOINTPROCESSING"
 msgid "&Full Floating Point Processing"
