@@ -402,7 +402,7 @@ msgstr "Dot&knout se okna zvenčí"
 
 msgctxt "POPUP"
 msgid "&Aspect Ratio"
-msgstr "Poměr stran"
+msgstr "Po&měr stran"
 
 msgctxt "ID_ASPECTRATIO_DAR"
 msgid "&Default (DAR)"
