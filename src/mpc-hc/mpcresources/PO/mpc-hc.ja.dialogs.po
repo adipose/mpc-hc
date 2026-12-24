@@ -617,7 +617,7 @@ msgstr "エクスプローラーのコンテキストメニュー"
 
 msgctxt "IDD_PPAGEFORMATS_IDC_CHECK6"
 msgid "Directory"
-msgstr "ディレクトリ"
+msgstr "フォルダー"
 
 msgctxt "IDD_PPAGEFORMATS_IDC_CHECK7"
 msgid "Playlist"
