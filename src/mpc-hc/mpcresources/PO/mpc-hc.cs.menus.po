@@ -774,11 +774,11 @@ msgstr "Nabídka &titulků"
 
 msgctxt "ID_NAVIGATE_AUDIOMENU"
 msgid "&Audio Menu"
-msgstr "Nabídka zvukových stop"
+msgstr "Nabídka &zvukových stop"
 
 msgctxt "ID_NAVIGATE_ANGLEMENU"
 msgid "An&gle Menu"
-msgstr "Nabídka úhlů pohledu kamery"
+msgstr "Nabídka úhlů pohledu &kamery"
 
 msgctxt "ID_NAVIGATE_CHAPTERMENU"
 msgid "&Chapter Menu"
