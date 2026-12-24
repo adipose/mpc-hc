@@ -806,7 +806,7 @@ msgstr "&Parametry příkazového řádku"
 
 msgctxt "ID_HELP_TOOLBARIMAGES"
 msgid "Download &Toolbar Images"
-msgstr "Vzhledy panelu tlačítek"
+msgstr "&Vzhledy panelu tlačítek"
 
 msgctxt "ID_HELP_DONATE"
 msgid "&Donate"
