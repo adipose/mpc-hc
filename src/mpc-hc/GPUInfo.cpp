@@ -21,6 +21,7 @@
 #include "stdafx.h"
 #include "GPUInfo.h"
 #include <dxva2api.h>
+#include "CrashReporter.h"
 
 #pragma comment(lib,"d3d11.lib")
 #pragma comment(lib, "dxva2.lib")
@@ -73,6 +74,7 @@ GPUDetect::GPUDetect(bool check_hwa_caps /*= true*/, bool skip_d3d11 /*= false*/
                     if (GetGPUDetailsDX11(pIDXGIFactory1, 0, &gpu1)) {
                         gpu_count = 1;
                         featurelevel = (DWORD)fl_available;
+                        CrashReporter::SetInfo(L"GPU", GetGPUID1() + L" " + gpu1.GetDriverVersionString() + L" d3d11");
                         if (GetGPUDetailsDX11(pIDXGIFactory1, 1, &gpu2)) {
                             gpu_count = 2;
                         }
@@ -126,6 +128,14 @@ GPUDetect::GPUDetect(bool check_hwa_caps /*= true*/, bool skip_d3d11 /*= false*/
         pD3D11Device->Release();
     }
 
+    if (AMD_DXVA2_Blacklist()) {
+        return;
+    }
+
+    if (gpu_count > 0 && gpu1.vendorid == PCIV_MICROSOFT) {
+        return;
+    }
+
     // DirectX 9
     if (skip_d3d11 || !gpu_count || check_hwa_caps && !hwa_caps_dx11) {
         IDirect3D9Ex* pD3D = nullptr;
@@ -138,6 +148,7 @@ GPUDetect::GPUDetect(bool check_hwa_caps /*= true*/, bool skip_d3d11 /*= false*/
                     if (!gpu_count) {
                         gpu1 = tmpgpu;
                         gpu_count = 1;
+                        CrashReporter::SetInfo(L"GPU", GetGPUID1() + L" " + gpu1.GetDriverVersionString() + L" d3d9");
                         if (count > 1) {
                             GPUDetails tmpgpu2;
                             if (GetGPUDetailsDX9(pD3D, 1, &tmpgpu2)) {
@@ -287,7 +298,7 @@ bool GPUDetect::AMD_DXVA2_Blacklist()
 {
     if (gpu_count > 0 && gpu1.vendorid == PCIV_AMD && IsWindowsVersionOrGreaterBuild(8, 1, 0)) {
         // Radeon HD 2xxx-7xxx, buggy driver 15.7 till 15.11
-        if (gpu1.UMDVersion.QuadPart == MakeVersion(8,17,10,1404) || gpu1.UMDVersion.QuadPart >= MakeVersion(15,200,1046,0) && gpu1.UMDVersion.QuadPart < MakeVersion(15,201,1151,1009)) {
+        if (gpu1.UMDVersion.QuadPart >= MakeVersion(8,17,10,0) && gpu1.UMDVersion.QuadPart <= MakeVersion(8,17,10,1404) || gpu1.UMDVersion.QuadPart >= MakeVersion(15,200,1046,0) && gpu1.UMDVersion.QuadPart < MakeVersion(15,201,1151,1009)) {
             return true;
         }
     }
