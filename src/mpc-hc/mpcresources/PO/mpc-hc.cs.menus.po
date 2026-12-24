@@ -450,7 +450,7 @@ msgstr "Z&menšit velikost"
 
 msgctxt "ID_VIEW_INCWIDTH"
 msgid "I&ncrease Width"
-msgstr "Zvětšit šířku"
+msgstr "Zvětš&it šířku"
 
 msgctxt "ID_VIEW_DECWIDTH"
 msgid "D&ecrease Width"
