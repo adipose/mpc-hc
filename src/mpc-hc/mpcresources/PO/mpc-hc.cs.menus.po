@@ -386,7 +386,7 @@ msgstr "&Roztáhnout do okna"
 
 msgctxt "ID_VIEW_VF_FROMINSIDE"
 msgid "Touch Window From &Inside"
-msgstr "Dotknout se okna zevnitř"
+msgstr "Dotknout se okna ze&vnitř"
 
 msgctxt "ID_VIEW_VF_ZOOM1"
 msgid "Zoom &1"
