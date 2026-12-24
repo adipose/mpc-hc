@@ -762,7 +762,7 @@ msgstr "Přejít &na..."
 
 msgctxt "ID_NAVIGATE_TITLEMENU"
 msgid "&Title Menu"
-msgstr "Úvodní nabídka"
+msgstr "Ú&vodní nabídka"
 
 msgctxt "ID_NAVIGATE_ROOTMENU"
 msgid "&Root Menu"
