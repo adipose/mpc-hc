@@ -1352,7 +1352,7 @@ msgstr "Znovu sestavit graf filtrů"
 
 msgctxt "IDD_PPAGECAPTURE_IDC_PPAGECAPTURE_ST12"
 msgid "Stop filter graph"
-msgstr "Ukončit graf filtrů"
+msgstr "Zastavit graf filtrů"
 
 msgctxt "IDD_PPAGEVIDEORENDERER_IDC_STATIC"
 msgid "Common"
