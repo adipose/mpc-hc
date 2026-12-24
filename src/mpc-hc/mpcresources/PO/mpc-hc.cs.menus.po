@@ -302,7 +302,7 @@ msgstr "Tma (gamma 2.4)"
 
 msgctxt "POPUP"
 msgid "&Rendering Intent"
-msgstr "Vykreslení"
+msgstr "&Vykreslení"
 
 msgctxt "ID_VIEW_CM_INTENT_PERCEPTUAL"
 msgid "&Perceptual"
