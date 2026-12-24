@@ -5007,7 +5007,7 @@ msgstr "Zobrazit čas na levé straně posuvníku místo na pravé"
 
 msgctxt "IDS_PPAGEADVANCED_SHOW_LANG_STATUSBAR"
 msgid "Display current audio and subtitle language in status bar"
-msgstr "Zobrazit jazyk audia a titulků ve stavovém řádku"
+msgstr "Zobrazit aktuální jazyk zvuku a titulků ve stavovém řádku"
 
 msgctxt "IDS_PPAGEADVANCED_SHOW_FPS_STATUSBAR"
 msgid "Display current fps and rate in status bar"
