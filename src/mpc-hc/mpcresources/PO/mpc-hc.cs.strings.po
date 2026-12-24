@@ -1657,7 +1657,7 @@ msgstr "Nastavení shaderů po změně velikosti se nezdařilo"
 
 msgctxt "IDS_MAINFRM_BOTH_SHADERS_FAILED"
 msgid "Failed to set both pre-resize and post-resize shaders"
-msgstr "Nastavení shaderů před zvětšením ani shaderů po zvětšení se nezdařilo"
+msgstr "Nastavení shaderů před změnou velikosti i po ní se nezdařilo"
 
 msgctxt "IDS_DEBUGSHADERS_FIRSTRUN_MSG"
 msgid ""
