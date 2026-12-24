@@ -1561,7 +1561,7 @@ msgstr "&Skrýt titulky"
 
 msgctxt "IDS_PANSCAN_EDIT"
 msgid "&Edit..."
-msgstr "Upravit..."
+msgstr "Upr&avit..."
 
 msgctxt "IDS_INFOBAR_TITLE"
 msgid "Title"
