@@ -225,7 +225,7 @@ msgstr "&Zobrazení"
 
 msgctxt "ID_VIEW_D3DFULLSCREEN"
 msgid "D3D Fullscreen &Mode"
-msgstr "D3D Fullscreen režim"
+msgstr "D3D Fullscreen &režim"
 
 msgctxt "ID_VIEW_FULLSCREENGUISUPPORT"
 msgid "D3D Fullscreen &GUI Support"
