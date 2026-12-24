@@ -4524,7 +4524,7 @@ msgid ""
 "/cd\t\tLoad all the tracks of an Audio CD or (S)VCD,\n"
 "\t\t\"pathname\" means the drive path (optional)"
 msgstr ""
-"/cd\t\ttNačte všechny stopy Audio CD nebo (S)VCD,\n"
+"/cd\t\tNačte všechny stopy Audio CD nebo (S)VCD,\n"
 "\t\t\"cesta\" označuje cestu k jednotce (volitelné)"
 
 msgctxt "IDS_CMD_DEVICE"
