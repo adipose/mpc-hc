@@ -2604,7 +2604,7 @@ msgstr "Zvolit adresář"
 
 msgctxt "IDS_FAVORITES_QUICKADDFAVORITE"
 msgid "Quick add favorite"
-msgstr "Přidat k oblíbeným"
+msgstr "Rychle přidat k oblíbeným"
 
 msgctxt "IDS_DVB_CHANNEL_NUMBER"
 msgid "N"
