@@ -4287,7 +4287,7 @@ msgid ""
 "/pns \"px,py,zx,zy\"\tSpecify direct position and zoom values in the format "
 "\"px,py,zx,zy\""
 msgstr ""
-"/pns \"px,py,zx,zy\"\tZadej přímé hodnoty umístění a přiblížení ve tvaru "
+"/pns \"px,py,zx,zy\"\tUrčí přímé hodnoty pozice a přiblížení ve formátu "
 "\"px,py,zx,zy\""
 
 msgctxt "IDS_CMD_ICONASSOC"
