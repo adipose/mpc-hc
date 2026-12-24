@@ -519,7 +519,7 @@ msgstr "&Výchozí"
 
 msgctxt "IDS_SUBRESYNC_ORIGINAL"
 msgid "&Original"
-msgstr "Originální"
+msgstr "&Originální"
 
 msgctxt "IDS_SUBRESYNC_CURRENT"
 msgid "&Current"
