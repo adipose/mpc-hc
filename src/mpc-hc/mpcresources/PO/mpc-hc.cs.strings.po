@@ -3299,7 +3299,7 @@ msgstr "Náhled videa"
 
 msgctxt "IDS_SEEKBAR_HOVER_TOOLTIP"
 msgid "Seek Time"
-msgstr "Čas hledání"
+msgstr "Cílový čas"
 
 msgctxt "IDS_AG_VIDFRM_ZOOM1"
 msgid "Video Frame Zoom 1"
