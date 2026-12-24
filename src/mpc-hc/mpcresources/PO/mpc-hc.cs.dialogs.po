@@ -1599,7 +1599,7 @@ msgid ""
 "Shaders contain special effects which can be added to the video rendering "
 "process."
 msgstr ""
-"Shadery obsahují speciální efekty, které mohou ovlivnit proces vykreslování "
+"Shadery obsahují speciální efekty, které lze přidat do procesu vykreslování "
 "videa."
 
 msgctxt "IDD_PPAGESHADERS_IDC_BUTTON12"
