@@ -318,7 +318,7 @@ msgstr "&Sytost"
 
 msgctxt "ID_VIEW_CM_INTENT_ABSOLUTECOLORIMETRIC"
 msgid "&Absolute Colorimetric"
-msgstr "Absolutní kolorimetrické"
+msgstr "&Absolutní kolorimetrické"
 
 msgctxt "POPUP"
 msgid "&VSync"
