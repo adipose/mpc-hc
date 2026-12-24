@@ -2545,7 +2545,7 @@ msgstr "OSD：再生位置を表示"
 
 msgctxt "IDS_PPAGEWEBSERVER_0"
 msgid "Select the directory"
-msgstr "ディレクトリを選択"
+msgstr "フォルダーを選択"
 
 msgctxt "IDS_FAVORITES_QUICKADDFAVORITE"
 msgid "Quick add favorite"
