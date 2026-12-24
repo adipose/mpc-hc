@@ -182,7 +182,7 @@ msgstr ""
 
 msgctxt "IDD_OPEN_DLG_IDC_STATIC3"
 msgid "Open:"
-msgstr "Otevřít."
+msgstr "Otevřít:"
 
 msgctxt "IDD_OPEN_DLG_IDC_BUTTON1"
 msgid "Browse..."
