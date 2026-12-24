@@ -786,7 +786,7 @@ msgstr "Nabídka kap&itol"
 
 msgctxt "ID_FAVORITES"
 msgid "F&avorites"
-msgstr "Oblíbené"
+msgstr "Oblíb&ené"
 
 msgctxt "POPUP"
 msgid "&Help"
