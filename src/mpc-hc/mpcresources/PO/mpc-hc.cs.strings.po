@@ -4572,7 +4572,7 @@ msgstr "/monitoroff\tPo přehrání vypne obrazovku"
 
 msgctxt "IDS_CMD_PLAYNEXT"
 msgid "/playnext\t\tOpen next file in the folder after playback"
-msgstr "/playnext\t\tPo přehrání otevře další soubor v adresáři"
+msgstr "/playnext\t\tPo přehrání otevře další soubor ve složce"
 
 msgctxt "IDS_CMD_VIEWPRESET"
 msgid ""
