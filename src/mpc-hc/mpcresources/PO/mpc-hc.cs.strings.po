@@ -2987,7 +2987,7 @@ msgstr "Pozastavit"
 
 msgctxt "IDS_AG_TOGGLE_CAPTION"
 msgid "Toggle Caption&Menu"
-msgstr "Zobrazit/Skrýt záhlaví a hlavní nabídku"
+msgstr "Přepnout zobrazení záhlaví a hlavní nabídky"
 
 msgctxt "IDS_AG_TOGGLE_SEEKER"
 msgid "Toggle Seekbar"
