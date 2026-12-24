@@ -511,7 +511,7 @@ msgstr "&Smazat"
 
 msgctxt "IDS_SUBRESYNC_DUPLICATE"
 msgid "D&uplicate"
-msgstr "Duplikovat"
+msgstr "&Duplikovat"
 
 msgctxt "IDS_SUBRESYNC_RESET"
 msgid "&Reset"
