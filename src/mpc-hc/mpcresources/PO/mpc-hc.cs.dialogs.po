@@ -724,7 +724,7 @@ msgstr "Odstranit"
 
 msgctxt "IDD_PPAGEEXTERNALFILTERS_IDC_BUTTON8"
 msgid "Reset List"
-msgstr "Výchozí"
+msgstr "Obnovit seznam"
 
 msgctxt "IDD_FILEPROPDETAILS_IDC_STATIC"
 msgid "Type:"
