@@ -4682,7 +4682,7 @@ msgstr "Přidat časovou pozici videa do názvu souboru"
 
 msgctxt "IDS_PPAGEADVANCED_SAVEIMAGE_CURRENTTIME"
 msgid "Include current time in filename"
-msgstr "Přidat aktuální čas ke jménu souboru"
+msgstr "Přidat aktuální čas do názvu souboru"
 
 msgctxt "IDS_PPAGEADVANCED_ALLOW_INACCURATE_FASTSEEK"
 msgid ""
