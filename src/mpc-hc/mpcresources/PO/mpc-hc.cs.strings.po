@@ -2812,7 +2812,7 @@ msgstr ", Velikost: %I64d KB"
 
 msgctxt "IDS_MAINFRM_39"
 msgid ", Size: %I64d MB"
-msgstr ", Velikost: %I64dMB"
+msgstr ", Velikost: %I64d MB"
 
 msgctxt "IDS_MAINFRM_40"
 msgid ", Free: %I64d KB"
