@@ -2987,7 +2987,7 @@ msgstr "Zobrazit/Skrýt záhlaví a hlavní nabídku"
 
 msgctxt "IDS_AG_TOGGLE_SEEKER"
 msgid "Toggle Seekbar"
-msgstr "Zobrazit/Skrýt panel hledání"
+msgstr "Zobrazit/skrýt posuvník"
 
 msgctxt "IDS_AG_TOGGLE_CONTROLS"
 msgid "Toggle Controls"
