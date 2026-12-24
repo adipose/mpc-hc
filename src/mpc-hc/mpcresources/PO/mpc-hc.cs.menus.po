@@ -574,7 +574,7 @@ msgstr "A-B (Konec &B)"
 
 msgctxt "POPUP"
 msgid "&Playback Rate"
-msgstr "Rychlost přehrávání"
+msgstr "R&ychlost přehrávání"
 
 msgctxt "ID_PLAY_PLAYBACKRATE_025"
 msgid "0.25 x"
