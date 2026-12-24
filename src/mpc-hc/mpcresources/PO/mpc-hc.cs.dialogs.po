@@ -860,7 +860,7 @@ msgstr "&Nastavit"
 
 msgctxt "IDD_PNSPRESET_DLG_IDCANCEL"
 msgid "&Cancel"
-msgstr "Storno"
+msgstr "&Storno"
 
 msgctxt "IDD_PNSPRESET_DLG_IDOK"
 msgid "&Save"
