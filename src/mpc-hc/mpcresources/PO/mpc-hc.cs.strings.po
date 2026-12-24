@@ -5030,7 +5030,7 @@ msgstr "Zobrazit informace o videu (kodek, rozlišení) ve stavovém řádku."
 
 msgctxt "IDS_PPAGEADVANCED_PAUSE_WHILE_DRAGGING_SEEKBAR"
 msgid "Pause playback while dragging the seekbar."
-msgstr "Pozastavit přehrávání při posouvání panelu hledání."
+msgstr "Pozastavit přehrávání při přetahování posuvníku."
 
 msgctxt "IDS_PPAGEADVANCED_PAUSE_WHEN_MINIMIZED"
 msgid ""
