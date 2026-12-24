@@ -3196,7 +3196,7 @@ msgstr "Zobrazit/Skrýt stavový řádek"
 
 msgctxt "IDS_AG_TOGGLE_SUBRESYNC"
 msgid "Toggle Subresync Bar"
-msgstr "Zobrazit/Skrýt Subresync"
+msgstr "Zobrazit/skrýt panel Subresync"
 
 msgctxt "IDS_AG_TOGGLE_PLAYLIST"
 msgid "Toggle Playlist Bar"
