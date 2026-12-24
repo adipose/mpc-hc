@@ -189,7 +189,7 @@ msgstr "Automaticky přizpůsobit"
 
 msgctxt "POPUP"
 msgid "R&enderer Settings"
-msgstr "Nastavení rendereru"
+msgstr "Nastavení renderer&u"
 
 msgctxt "ID_VIEW_TEARING_TEST"
 msgid "&Tearing Test"
