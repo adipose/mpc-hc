@@ -233,7 +233,7 @@ msgstr "D3D Fullscreen s podporou &GUI"
 
 msgctxt "ID_VIEW_HIGHCOLORRESOLUTION"
 msgid "10-bit &RGB Output"
-msgstr "10bitový RGB výstup"
+msgstr "10bitový RGB &výstup"
 
 msgctxt "ID_VIEW_FORCEINPUTHIGHCOLORRESOLUTION"
 msgid "Force 10-bit RGB &Input"
