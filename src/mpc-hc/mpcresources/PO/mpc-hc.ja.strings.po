@@ -2016,7 +2016,7 @@ msgstr "カーソル移動時に表示（表示時間）："
 
 msgctxt "IDS_PPAGEFULLSCREEN_SHOHHOVERED"
 msgid "Show when hovering control, hide after:"
-msgstr "コントロールにカーソルを合わせたときに表示（表示時間）："
+msgstr "コントロールへのホバー時に表示（表示時間）："
 
 msgctxt "IDS_MAINFRM_PRE_SHADERS_FAILED"
 msgid "Failed to set pre-resize shaders"
