@@ -4465,7 +4465,7 @@ msgid ""
 "Automatic search and download will be disabled for all media files whose path contains any of the patterns entered here.\n"
 "For example, type: \"private dir\\videos|work\\\"."
 msgstr ""
-"Pro soubory jejichž cesta obsahuje některý ze zde zadaných řetězců bude zakázáno automatické vyhledávání a stahování.\n"
+"Pro všechny soubory médií, jejichž cesta obsahuje některý ze zde zadaných řetězců, bude zakázáno automatické vyhledávání a stahování.\n"
 "Zadejte například: \"soukromá složka\\videa|práce\\\"."
 
 msgctxt "IDS_CMD_PATHNAME"
