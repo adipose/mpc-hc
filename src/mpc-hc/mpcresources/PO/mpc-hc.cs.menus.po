@@ -294,7 +294,7 @@ msgstr "&Jasno (gamma 2.2)"
 
 msgctxt "ID_VIEW_CM_AMBIENTLIGHT_DIM"
 msgid "&Dim (2.35 Gamma)"
-msgstr "Šero (gamma 2.35)"
+msgstr "Š&ero (gamma 2.35)"
 
 msgctxt "ID_VIEW_CM_AMBIENTLIGHT_DARK"
 msgid "D&ark (2.4 Gamma)"
