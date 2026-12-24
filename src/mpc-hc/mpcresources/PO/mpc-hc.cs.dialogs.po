@@ -455,7 +455,7 @@ msgstr "Výchozí přiblížení:"
 
 msgctxt "IDD_PPAGEPLAYBACK_IDC_STATIC2"
 msgid "Auto fit factor:"
-msgstr "Přizpůsobit při poměru:"
+msgstr "Faktor automatického přizpůsobení:"
 
 msgctxt "IDD_PPAGEPLAYBACK_IDC_STATIC"
 msgid "min %"
