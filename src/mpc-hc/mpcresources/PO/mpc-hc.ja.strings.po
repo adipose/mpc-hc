@@ -2924,7 +2924,7 @@ msgstr "一時停止"
 
 msgctxt "IDS_AG_TOGGLE_CAPTION"
 msgid "Toggle Caption&Menu"
-msgstr "タイトルとメニューの表示切替"
+msgstr "タイトルバーとメニューの表示切替"
 
 msgctxt "IDS_AG_TOGGLE_SEEKER"
 msgid "Toggle Seekbar"
