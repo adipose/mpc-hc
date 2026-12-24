@@ -686,7 +686,7 @@ msgstr "Sekundární titulková stopa"
 
 msgctxt "ID_VIDEO_STREAMS"
 msgid "Vide&o Track"
-msgstr "&Video stopa"
+msgstr "Obrazo&vá stopa"
 
 msgctxt "POPUP"
 msgid "&Volume"
