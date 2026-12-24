@@ -105,7 +105,7 @@ msgstr "Záh&laví a Hlavní nabídka"
 
 msgctxt "ID_VIEW_SEEKER"
 msgid "See&k Bar"
-msgstr "Panel &hledání"
+msgstr "Posuvník pře&hrávání"
 
 msgctxt "ID_VIEW_CONTROLS"
 msgid "&Controls"
