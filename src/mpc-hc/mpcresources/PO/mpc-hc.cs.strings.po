@@ -89,7 +89,7 @@ msgstr "DVD"
 
 msgctxt "IDS_PLAYLOOPMODE_AB"
 msgid "A-B Repeat: Reset Positions"
-msgstr "Opakování A-B: Resetovat pozice"
+msgstr "Opakování A-B: Zrušit pozice"
 
 msgctxt "IDS_PLAY_LOOPMODE_AB"
 msgid "A-B"
