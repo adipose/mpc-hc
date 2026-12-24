@@ -543,7 +543,7 @@ msgstr "S&nížit"
 
 msgctxt "IDS_SUBRESYNC_INCREASE"
 msgid "&Increase"
-msgstr "Zvýšit"
+msgstr "&Zvýšit"
 
 msgctxt "IDS_OPTIONS_CAPTION"
 msgid "Options"
