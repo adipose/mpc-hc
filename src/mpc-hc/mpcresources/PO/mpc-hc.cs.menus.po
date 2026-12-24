@@ -742,7 +742,7 @@ msgstr "Odhlásit uživa&tele"
 
 msgctxt "ID_AFTERPLAYBACK_LOCK"
 msgid "&Lock"
-msgstr "Uzamknout počítač"
+msgstr "U&zamknout počítač"
 
 msgctxt "POPUP"
 msgid "&Navigate"
