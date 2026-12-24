@@ -245,7 +245,8 @@ msgstr "Zpracovat ve formátu s &plovoucí desetinnou čárkou"
 
 msgctxt "ID_VIEW_HALFFLOATINGPOINTPROCESSING"
 msgid "&Half Floating Point Processing"
-msgstr "Zpracovat ve formátu s plovoucí desetinnou čárkou poloviční přesnosti"
+msgstr ""
+"Zpracovat ve formátu s plovoucí desetinnou čárkou po&loviční přesnosti"
 
 msgctxt "ID_VIEW_DISABLEDESKTOPCOMPOSITION"
 msgid "Disable desktop composition (&Aero)"
