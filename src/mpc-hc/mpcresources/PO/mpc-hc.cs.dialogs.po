@@ -1929,7 +1929,7 @@ msgstr "Prvky stavového řádku"
 
 msgctxt "IDD_PPAGETHEME_IDC_CHECK3"
 msgid "Track Language"
-msgstr "Jazykové stopy"
+msgstr "Jazyk stopy"
 
 msgctxt "IDD_PPAGETHEME_IDC_CHECK4"
 msgid "Video Info"
