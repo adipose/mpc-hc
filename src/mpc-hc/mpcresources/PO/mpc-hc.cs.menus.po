@@ -766,7 +766,7 @@ msgstr "Ú&vodní nabídka"
 
 msgctxt "ID_NAVIGATE_ROOTMENU"
 msgid "&Root Menu"
-msgstr "Hlavní nabídka"
+msgstr "&Hlavní nabídka"
 
 msgctxt "ID_NAVIGATE_SUBPICTUREMENU"
 msgid "&Subtitle Menu"
