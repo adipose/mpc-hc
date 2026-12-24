@@ -2808,7 +2808,7 @@ msgstr ", Celkem: %ld, Zahozeno: %ld"
 
 msgctxt "IDS_MAINFRM_38"
 msgid ", Size: %I64d KB"
-msgstr ", Velikost: %I64dKB"
+msgstr ", Velikost: %I64d KB"
 
 msgctxt "IDS_MAINFRM_39"
 msgid ", Size: %I64d MB"
