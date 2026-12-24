@@ -298,7 +298,7 @@ msgstr "Š&ero (gamma 2.35)"
 
 msgctxt "ID_VIEW_CM_AMBIENTLIGHT_DARK"
 msgid "D&ark (2.4 Gamma)"
-msgstr "Tma (gamma 2.4)"
+msgstr "&Tma (gamma 2.4)"
 
 msgctxt "POPUP"
 msgid "&Rendering Intent"
