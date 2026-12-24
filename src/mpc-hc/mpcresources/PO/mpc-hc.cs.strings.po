@@ -4307,7 +4307,7 @@ msgstr "/debug\t\tZobrazí ladicí informace v OSD"
 
 msgctxt "IDS_CMD_NOCRASHREPORTER"
 msgid "/nocrashreporter\tDisable the crash reporter"
-msgstr "/nocrashreporter\tDisable the crash reporter"
+msgstr "/nocrashreporter\tVypne nástroj pro hlášení pádů"
 
 msgctxt "IDS_CMD_SLAVE"
 msgid "/slave \"hWnd\"\tUse MPC-HC as slave"
