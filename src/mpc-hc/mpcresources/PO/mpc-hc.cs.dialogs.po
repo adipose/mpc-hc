@@ -451,7 +451,7 @@ msgstr "Přiblížení a zarovnání"
 
 msgctxt "IDD_PPAGEPLAYBACK_IDC_CHECK5"
 msgid "Auto-zoom:"
-msgstr "Výchozí přiblížení:"
+msgstr "Automatické přiblížení:"
 
 msgctxt "IDD_PPAGEPLAYBACK_IDC_STATIC2"
 msgid "Auto fit factor:"
