@@ -6,14 +6,14 @@
 # O SA, 2021
 # Sonozaki Shion <mskt01a@gmail.com>, 2021
 # ever_green, 2026
-# Transifex sync (Studio), 2026
+# Lark8037, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: MPC-HC\n"
-"POT-Creation-Date: 2026-07-18 21:00:08+0000\n"
-"PO-Revision-Date: 2026-12-24 04:01+0000\n"
-"Last-Translator: Transifex sync (Studio)\n"
+"POT-Creation-Date: 2026-11-02 21:07:38+0000\n"
+"PO-Revision-Date: 2020-01-02 07:46+0000\n"
+"Last-Translator: Lark8037, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/mpchc/teams/106126/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -173,11 +173,11 @@ msgctxt "IDD_OPEN_DLG_IDC_STATIC2"
 msgid ""
 "Type the address of a movie or audio file (on the Internet or your computer)"
 " and the player will open it for you."
-msgstr "再生したい動画やオーディオ ファイルのアドレス (URL またはコンピューター内の場所) を入力してください。プレーヤーで開きます。"
+msgstr "インターネット上やPC内にあるビデオ・音声ファイルのアドレスを入力すると、そのファイルを開きます。"
 
 msgctxt "IDD_OPEN_DLG_IDC_STATIC3"
 msgid "Open:"
-msgstr "開く:"
+msgstr "開く："
 
 msgctxt "IDD_OPEN_DLG_IDC_BUTTON1"
 msgid "Browse..."
@@ -796,7 +796,7 @@ msgstr "お気に入りの整理"
 
 msgctxt "IDD_FAVORGANIZE_IDC_BUTTON5"
 msgid "Browse..."
-msgstr ""
+msgstr "参照..."
 
 msgctxt "IDD_FAVORGANIZE_IDC_BUTTON1"
 msgid "Rename"
