@@ -539,7 +539,7 @@ msgstr "&Ne"
 
 msgctxt "IDS_SUBRESYNC_DECREASE"
 msgid "&Decrease"
-msgstr "Snížit"
+msgstr "S&nížit"
 
 msgctxt "IDS_SUBRESYNC_INCREASE"
 msgid "&Increase"
