@@ -4678,7 +4678,7 @@ msgstr ""
 
 msgctxt "IDS_PPAGEADVANCED_SAVEIMAGE_POSITION"
 msgid "Include video position in filename"
-msgstr "Přidat pozici videa ke jménu souboru"
+msgstr "Přidat časovou pozici videa do názvu souboru"
 
 msgctxt "IDS_PPAGEADVANCED_SAVEIMAGE_CURRENTTIME"
 msgid "Include current time in filename"
