@@ -2461,7 +2461,7 @@ msgstr "DVDメニュー：戻る"
 
 msgctxt "IDS_MPLAYERC_75"
 msgid "DVD Menu Leave"
-msgstr "DVDメニュー：終了"
+msgstr "DVDメニュー：閉じる"
 
 msgctxt "IDS_AG_BOSS_KEY"
 msgid "Boss key"
