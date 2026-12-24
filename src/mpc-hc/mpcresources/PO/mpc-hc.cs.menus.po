@@ -290,7 +290,7 @@ msgstr "&Osvětlení prostředí"
 
 msgctxt "ID_VIEW_CM_AMBIENTLIGHT_BRIGHT"
 msgid "&Bright (2.2 Gamma)"
-msgstr "Jasno (gamma 2.2)"
+msgstr "&Jasno (gamma 2.2)"
 
 msgctxt "ID_VIEW_CM_AMBIENTLIGHT_DIM"
 msgid "&Dim (2.35 Gamma)"
