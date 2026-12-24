@@ -437,7 +437,7 @@ msgstr "&Opravit rozdíl poměru stran obrazovky a plochy"
 
 msgctxt "POPUP"
 msgid "P&nS Frame Adjust"
-msgstr "Pan a Scan přizpůsobení obrazu"
+msgstr "Pan a Scan přizpůsobení ob&razu"
 
 msgctxt "ID_VIEW_INCSIZE"
 msgid "&Increase Size"
