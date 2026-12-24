@@ -768,7 +768,7 @@ msgstr "お気に入りに追加"
 
 msgctxt "IDD_FAVADD_IDC_STATIC1"
 msgid "Choose a name for your shortcut:"
-msgstr "ショートカットの名前を選択してください："
+msgstr "ショートカットの名前を入力してください："
 
 msgctxt "IDD_FAVADD_IDC_CHECK1"
 msgid "Remember position"
