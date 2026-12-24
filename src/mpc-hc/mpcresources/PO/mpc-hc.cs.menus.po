@@ -726,7 +726,7 @@ msgstr "&Ukončit přehrávač"
 
 msgctxt "ID_AFTERPLAYBACK_STANDBY"
 msgid "&Stand By"
-msgstr "Pohotovostní režim"
+msgstr "&Pohotovostní režim"
 
 msgctxt "ID_AFTERPLAYBACK_HIBERNATE"
 msgid "&Hibernate"
