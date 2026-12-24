@@ -1416,7 +1416,7 @@ msgstr "Zapnout/Vypnout náhodné přehrávání"
 
 msgctxt "IDS_AUDIOSHIFT_ONOFF"
 msgid "Toggle Audio Delay"
-msgstr "Zapnout/Vypnout zpozdění zvuku"
+msgstr "Zapnout/vypnout zpoždění zvuku"
 
 msgctxt "IDS_AG_EDL_NEW_CLIP"
 msgid "EDL new clip"
