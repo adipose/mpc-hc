@@ -21,7 +21,7 @@ msgstr ""
 
 msgctxt "IDS_INFOBAR_LOCATION"
 msgid "Location"
-msgstr "Umístění"
+msgstr "Pozice"
 
 msgctxt "IDS_INFOBAR_VIDEO"
 msgid "Video"
