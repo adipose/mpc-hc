@@ -1512,7 +1512,7 @@ msgstr "s"
 
 msgctxt "IDD_PPAGEFULLSCREEN_IDC_CHECK3"
 msgid "Apply default monitor mode on fullscreen exit"
-msgstr "Po skončení režimu na celou obrazovku obnovit výchozí nastavení"
+msgstr "Při opuštění celé obrazovky použít výchozí režim monitoru"
 
 msgctxt "IDD_PPAGEFULLSCREEN_IDC_RESTORERESCHECK"
 msgid "Restore resolution on program exit"
