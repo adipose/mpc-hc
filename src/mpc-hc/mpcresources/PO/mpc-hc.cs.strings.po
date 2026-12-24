@@ -117,7 +117,7 @@ msgstr "Světlý"
 
 msgctxt "IDS_THEMEMODE_WINDOWS"
 msgid "Windows Default"
-msgstr "Výchozí"
+msgstr "Podle Windows"
 
 msgctxt "IDS_INFOBAR_CHANNEL"
 msgid "Channel"
