@@ -447,7 +447,7 @@ msgstr "Nepodařilo se propojit žádné z vývodů DVD navigátoru"
 
 msgctxt "IDS_PLAYLIST_OPEN"
 msgid "&Open"
-msgstr "Otevřít"
+msgstr "&Otevřít"
 
 msgctxt "IDS_PLAYLIST_ADD"
 msgid "A&dd"
