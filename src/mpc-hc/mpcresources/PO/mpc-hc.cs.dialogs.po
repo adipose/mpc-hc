@@ -740,7 +740,7 @@ msgstr "Délka:"
 
 msgctxt "IDD_FILEPROPDETAILS_IDC_STATIC"
 msgid "Video size:"
-msgstr "Velikost videa:"
+msgstr "Rozměry videa:"
 
 msgctxt "IDD_FILEPROPDETAILS_IDC_STATIC"
 msgid "Created:"
