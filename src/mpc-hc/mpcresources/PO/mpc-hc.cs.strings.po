@@ -1489,7 +1489,7 @@ msgstr "Přiblížit na širokoúhlou obrazovku,%.3f,%.3f,%.3f,%.3f"
 
 msgctxt "IDS_SCALE_ULTRAWIDE"
 msgid "Zoom to Ultra-Widescreen,%.3f,%.3f,%.3f,%.3f"
-msgstr "Přiblížit na ultra širokoúhlou obrazovku,%.3f,%.3f,%.3f,%.3f"
+msgstr "Přiblížit na ultraširokoúhlou obrazovku,%.3f,%.3f,%.3f,%.3f"
 
 msgctxt "IDS_PLAYLIST_HIDEFS"
 msgid "&Hide on Fullscreen"
