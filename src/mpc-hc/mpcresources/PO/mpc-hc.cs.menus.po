@@ -382,7 +382,7 @@ msgstr "Dvojnásobná velikost"
 
 msgctxt "ID_VIEW_VF_STRETCH"
 msgid "&Stretch To Window"
-msgstr "Roztáhnout do okna"
+msgstr "&Roztáhnout do okna"
 
 msgctxt "ID_VIEW_VF_FROMINSIDE"
 msgid "Touch Window From &Inside"
