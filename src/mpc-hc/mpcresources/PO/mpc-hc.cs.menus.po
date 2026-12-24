@@ -782,7 +782,7 @@ msgstr "Nabídka úhlů pohledu &kamery"
 
 msgctxt "ID_NAVIGATE_CHAPTERMENU"
 msgid "&Chapter Menu"
-msgstr "Nabídka kapitol"
+msgstr "Nabídka kap&itol"
 
 msgctxt "ID_FAVORITES"
 msgid "F&avorites"
