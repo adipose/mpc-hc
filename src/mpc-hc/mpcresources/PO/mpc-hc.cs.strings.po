@@ -4145,7 +4145,7 @@ msgstr "Po přehrání: Vypnout obrazovku"
 
 msgctxt "IDS_AFTERPLAYBACK_PLAYNEXT"
 msgid "After Playback: Play next file in the folder"
-msgstr "Po přehrání: Přehrát další soubor v adresáři"
+msgstr "Po přehrání: Přehrát další soubor ve složce"
 
 msgctxt "IDS_AFTERPLAYBACK_DONOTHING"
 msgid "After Playback: Do nothing"
