@@ -698,7 +698,7 @@ msgstr "&Zvýšit"
 
 msgctxt "ID_VOLUME_DOWN"
 msgid "&Down"
-msgstr "Snížit"
+msgstr "&Snížit"
 
 msgctxt "ID_VOLUME_MUTE"
 msgid "&Mute"
