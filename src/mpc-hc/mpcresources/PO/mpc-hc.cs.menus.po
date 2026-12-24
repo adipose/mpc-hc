@@ -250,7 +250,7 @@ msgstr ""
 
 msgctxt "ID_VIEW_DISABLEDESKTOPCOMPOSITION"
 msgid "Disable desktop composition (&Aero)"
-msgstr "Zakázat kompozici plochy"
+msgstr "&Zakázat kompozici plochy"
 
 msgctxt "ID_VIEW_ENABLEFRAMETIMECORRECTION"
 msgid "Enable Frame Time &Correction"
