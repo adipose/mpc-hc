@@ -467,7 +467,7 @@ msgstr "&Zkopírovat"
 
 msgctxt "IDS_PLAYLIST_SAVE"
 msgid "Sa&ve"
-msgstr "Uložit"
+msgstr "Uloži&t"
 
 msgctxt "IDS_PLAYLIST_SAVEAS"
 msgid "&Save As..."
