@@ -458,7 +458,7 @@ msgstr "Zmenši&t šířku"
 
 msgctxt "ID_VIEW_INCHEIGHT"
 msgid "In&crease Height"
-msgstr "Zvětšit výšku"
+msgstr "Zvětšit výš&ku"
 
 msgctxt "ID_VIEW_DECHEIGHT"
 msgid "Decre&ase Height"
