@@ -463,7 +463,7 @@ msgstr "&Vymazat"
 
 msgctxt "IDS_PLAYLIST_COPYTOCLIPBOARD"
 msgid "&Copy to clipboard"
-msgstr "Zkopírovat"
+msgstr "&Zkopírovat"
 
 msgctxt "IDS_PLAYLIST_SAVE"
 msgid "Sa&ve"
