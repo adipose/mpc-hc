@@ -1608,7 +1608,7 @@ msgstr "Přidat shader soubor"
 
 msgctxt "IDD_PPAGESHADERS_IDC_BUTTON13"
 msgid "Remove"
-msgstr "Odebrat filtr"
+msgstr "Odebrat"
 
 msgctxt "IDD_PPAGESHADERS_IDC_BUTTON1"
 msgid "Add to pre-resize"
