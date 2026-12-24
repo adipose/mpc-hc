@@ -241,7 +241,7 @@ msgstr "Vynutit 10bitový RGB v&stup"
 
 msgctxt "ID_VIEW_FULLFLOATINGPOINTPROCESSING"
 msgid "&Full Floating Point Processing"
-msgstr "Zpracovat ve formátu s plovoucí desetinnou čárkou"
+msgstr "Zpracovat ve formátu s &plovoucí desetinnou čárkou"
 
 msgctxt "ID_VIEW_HALFFLOATINGPOINTPROCESSING"
 msgid "&Half Floating Point Processing"
