@@ -1982,7 +1982,7 @@ msgstr "Ukončit"
 
 msgctxt "IDS_AG_PLAYPAUSE"
 msgid "Play/Pause"
-msgstr "Přehrát/Pozastavit"
+msgstr "Přehrát/pozastavit"
 
 msgctxt "IDS_AG_PLAY"
 msgid "Play"
