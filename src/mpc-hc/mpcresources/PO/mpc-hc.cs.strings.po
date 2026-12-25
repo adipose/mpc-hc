@@ -3184,7 +3184,7 @@ msgstr ""
 
 msgctxt "IDS_AG_TOGGLE_INFO"
 msgid "Toggle Information"
-msgstr "Zobrazit/Skrýt informace"
+msgstr "Zobrazit/skrýt informace"
 
 msgctxt "IDS_AG_TOGGLE_STATS"
 msgid "Toggle Statistics"
