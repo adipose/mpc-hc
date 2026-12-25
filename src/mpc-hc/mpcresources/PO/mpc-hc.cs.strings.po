@@ -4783,7 +4783,7 @@ msgid ""
 "\"Output\" settings)"
 msgstr ""
 "/audiorenderer N\tPoužije audiorenderer N, kde N začíná od 1\n"
-"\t\t(viz nastavení \"Výstup\")"
+"\t\t(viz nastavení „Výstup“)"
 
 msgctxt "IDS_CMD_SHADERPRESET"
 msgid "/shaderpreset \"Pr\"\tStart using \"Pr\" shader preset"
