@@ -60,7 +60,7 @@ msgstr "关闭(&C)"
 
 msgctxt "ID_FILE_SAVE_COPY"
 msgid "&Save a Copy..."
-msgstr "保存副本(&S)..."
+msgstr "保存副本(&S)…"
 
 msgctxt "ID_FILE_SAVE_IMAGE"
 msgid "Save &Image..."
