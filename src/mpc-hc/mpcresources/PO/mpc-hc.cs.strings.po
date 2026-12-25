@@ -2595,7 +2595,7 @@ msgstr "Předchozí titulky (DVD)"
 
 msgctxt "IDS_MPLAYERC_97"
 msgid "On/Off Subtitle (DVD)"
-msgstr "Zapnout/Vypnout titulky (DVD)"
+msgstr "Zapnout/vypnout titulky (DVD)"
 
 msgctxt "IDS_OSD_DISPLAY_CURRENT_TIME"
 msgid "OSD: Display Current Time"
