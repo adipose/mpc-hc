@@ -249,7 +249,7 @@ msgstr "Obsah"
 
 msgctxt "IDS_CONTENT_MOVIE_DRAMA"
 msgid "Movie/Drama"
-msgstr "Filmy / Dramata"
+msgstr "Filmy / dramata"
 
 msgctxt "IDS_CONTENT_NEWS_CURRENTAFFAIRS"
 msgid "News/Current affairs"
