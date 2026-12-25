@@ -3208,7 +3208,7 @@ msgstr "Zobrazit/skrýt panel záznamu"
 
 msgctxt "IDS_AG_TOGGLE_DEBUGSHADERS"
 msgid "Toggle Debug Shaders"
-msgstr "Zobrazit/Skrýt ladění shaderů"
+msgstr "Zobrazit/skrýt ladění shaderů"
 
 msgctxt "IDS_AG_ZOOM_50"
 msgid "Zoom 50%"
