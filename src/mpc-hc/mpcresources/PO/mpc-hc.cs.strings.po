@@ -5,14 +5,13 @@
 # MPC HC <adiposegithub@gmail.com>, 2020
 # Jindřich T, 2026
 # Michal Várady <miko.vaji@gmail.com>, 2026
-# Transifex sync (Studio), 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: MPC-HC\n"
-"POT-Creation-Date: 2026-07-18 21:00:08+0000\n"
-"PO-Revision-Date: 2026-12-25 05:59+0000\n"
-"Last-Translator: Transifex sync (Studio)\n"
+"POT-Creation-Date: 2026-12-01 11:48:10+0000\n"
+"PO-Revision-Date: 2020-01-02 07:46+0000\n"
+"Last-Translator: Michal Várady <miko.vaji@gmail.com>, 2026\n"
 "Language-Team: Czech (https://app.transifex.com/mpchc/teams/106126/cs/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2226,7 +2225,7 @@ msgstr "Zapnout/Vypnout Direct3D fullscreen"
 
 msgctxt "IDS_MPLAYERC_100"
 msgid "Goto Prev Subtitle"
-msgstr "Přejít na předchozí titulky"
+msgstr "Přejít na předchozí titulek"
 
 msgctxt "IDS_MPLAYERC_101"
 msgid "Goto Next Subtitle"
