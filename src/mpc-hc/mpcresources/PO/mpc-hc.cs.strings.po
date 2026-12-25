@@ -1169,7 +1169,7 @@ msgstr "Otevřít adresář"
 
 msgctxt "IDS_AG_TOGGLE_NAVIGATION"
 msgid "Toggle Navigation Bar"
-msgstr "Zobrazit/Skrýt navigační panel"
+msgstr "Zobrazit/skrýt navigační panel"
 
 msgctxt "IDS_AG_VSYNCACCURATE"
 msgid "Accurate VSync"
