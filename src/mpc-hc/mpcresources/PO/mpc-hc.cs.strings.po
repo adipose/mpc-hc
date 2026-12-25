@@ -2229,7 +2229,7 @@ msgstr "Přejít na předchozí titulek"
 
 msgctxt "IDS_MPLAYERC_101"
 msgid "Goto Next Subtitle"
-msgstr "Přejít na další titulky"
+msgstr "Přejít na další titulek"
 
 msgctxt "IDS_MPLAYERC_102"
 msgid "Subresync: shift -100ms"
