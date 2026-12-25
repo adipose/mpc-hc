@@ -534,7 +534,7 @@ msgstr "&Přehrát"
 
 msgctxt "ID_PLAY_PLAYPAUSE"
 msgid "&Play/Pause"
-msgstr "&Přehrát/Pozastavit"
+msgstr "&Přehrát/pozastavit"
 
 msgctxt "ID_PLAY_STOP"
 msgid "&Stop"
