@@ -3068,7 +3068,7 @@ msgid ""
 "\"Smart App Control\"."
 msgstr ""
 "Soubor se nepodařilo přehrát. Při načítání interního filtru došlo k chybě. "
-"Příčinou může být funkce \"Inteligentní řízení aplikací\"."
+"Příčinou může být funkce „Inteligentní řízení aplikací“."
 
 msgctxt "IDS_MAINFRM_RENDERFAIL_CORRUPT"
 msgid ""
