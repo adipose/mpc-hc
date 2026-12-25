@@ -2411,7 +2411,7 @@ msgstr "Dvojitým kliknutím otevřete umístění souboru."
 
 msgctxt "IDS_TOOLTIP_REMAINING_TIME"
 msgid "Toggle between elapsed and remaining time"
-msgstr "Kliknutím přepnete mezi uplynulým a zbývajícím časem"
+msgstr "Kliknutím přepnete mezi uplynulým a zbývajícím časem."
 
 msgctxt "IDS_UPDATE_DELAY_ERROR_TITLE"
 msgid "Invalid delay"
