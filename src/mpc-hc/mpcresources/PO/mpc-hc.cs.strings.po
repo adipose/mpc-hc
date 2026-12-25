@@ -2840,7 +2840,7 @@ msgstr "Titulky: %s"
 
 msgctxt "IDS_MAINFRM_46"
 msgid "Select the path for the DVD/BD:"
-msgstr "Zadejte cestu k DVD / BD:"
+msgstr "Zadejte cestu k DVD/BD:"
 
 msgctxt "IDS_SUB_LOADED_SUCCESS"
 msgid " loaded successfully"
