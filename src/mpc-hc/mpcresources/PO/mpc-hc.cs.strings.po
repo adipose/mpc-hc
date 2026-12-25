@@ -4428,7 +4428,7 @@ msgstr "Zadejte přihlašovací údaje"
 
 msgctxt "IDS_SUB_CREDENTIALS_MSG"
 msgid "Enter your credentials to connect to: "
-msgstr "Zadejte přihlašovací údaje spojení:"
+msgstr "Zadejte přihlašovací údaje spojení: "
 
 msgctxt "IDS_ASPECT_RATIO_SAR"
 msgid "Aspect Ratio: Assume square pixels (SAR)"
