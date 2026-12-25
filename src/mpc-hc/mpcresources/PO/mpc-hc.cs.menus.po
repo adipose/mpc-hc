@@ -33,7 +33,7 @@ msgstr "Otevřít &soubor/URL..."
 
 msgctxt "ID_FILE_OPENDVDBD"
 msgid "Open &DVD/BD..."
-msgstr "Otevřít &DVD / BD..."
+msgstr "Otevřít &DVD/BD..."
 
 msgctxt "ID_FILE_OPENDEVICE"
 msgid "Open De&vice..."
