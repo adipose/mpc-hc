@@ -40,7 +40,7 @@ msgstr "打开 DVD/BD(&D)…"
 
 msgctxt "ID_FILE_OPENDEVICE"
 msgid "Open De&vice..."
-msgstr "打开设备(&V)..."
+msgstr "打开设备(&V)…"
 
 msgctxt "ID_FILE_OPENDIRECTORY"
 msgid "Open Dir&ectory..."
