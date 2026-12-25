@@ -760,7 +760,7 @@ msgstr "下一个(&N)"
 
 msgctxt "ID_NAVIGATE_GOTO"
 msgid "&Go To..."
-msgstr "转到(&G)..."
+msgstr "转到(&G)…"
 
 msgctxt "ID_NAVIGATE_TITLEMENU"
 msgid "&Title Menu"
