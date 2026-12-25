@@ -3179,7 +3179,7 @@ msgid ""
 "Unrecognized switch(es) found in command line string: \n"
 "\n"
 msgstr ""
-"V příkazovém řádku byly použity neznámé parametry: \n"
+"V příkazovém řádku byly nalezeny nerozpoznané přepínače: \n"
 "\n"
 
 msgctxt "IDS_AG_TOGGLE_INFO"
