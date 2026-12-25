@@ -2022,7 +2022,7 @@ msgstr "Programy pro děti/mladistvé"
 
 msgctxt "IDS_CONTENT_MUSIC_BALLET_DANCE"
 msgid "Music/Ballet/Dance"
-msgstr "Hudba / Balet / Tanec"
+msgstr "Hudba / balet / tanec"
 
 msgctxt "IDS_CONTENT_MUSIC_ART_CULTURE"
 msgid "Arts/Culture"
