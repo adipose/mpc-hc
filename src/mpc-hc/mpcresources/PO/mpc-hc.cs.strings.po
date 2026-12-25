@@ -3950,7 +3950,7 @@ msgstr "Vlastní přiřazení kanálů: Vypnuto"
 
 msgctxt "IDS_NORMALIZE"
 msgid "Toggle normalization"
-msgstr "Zapnout/Vypnout normalizaci"
+msgstr "Zapnout/vypnout normalizaci"
 
 msgctxt "IDS_OSD_NORMALIZE_ON"
 msgid "Normalization: On"
