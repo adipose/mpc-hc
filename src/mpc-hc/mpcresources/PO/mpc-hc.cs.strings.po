@@ -2563,7 +2563,7 @@ msgstr "Automaticky kopírovat titulky do schránky"
 
 msgctxt "IDS_MPLAYERC_85"
 msgid "On/Off Subtitle"
-msgstr "Zapnout/Vypnout titulky"
+msgstr "Zapnout/vypnout titulky"
 
 msgctxt "IDS_MPLAYERC_86"
 msgid "Reload Subtitles"
