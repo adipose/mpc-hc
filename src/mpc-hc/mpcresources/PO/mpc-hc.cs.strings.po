@@ -2407,7 +2407,7 @@ msgstr "Přiblížení: Automaticky (jen větší)"
 
 msgctxt "IDS_TOOLTIP_EXPLORE_TO_FILE"
 msgid "Double click to open file location"
-msgstr "Dvojitým kliknutím otevřete umístění souboru"
+msgstr "Dvojitým kliknutím otevřete umístění souboru."
 
 msgctxt "IDS_TOOLTIP_REMAINING_TIME"
 msgid "Toggle between elapsed and remaining time"
