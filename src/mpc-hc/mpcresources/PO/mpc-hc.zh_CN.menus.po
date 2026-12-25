@@ -28,7 +28,7 @@ msgstr "文件(&F)"
 
 msgctxt "ID_FILE_OPENQUICK"
 msgid "&Quick Open File..."
-msgstr "快速打开文件(&Q)..."
+msgstr "快速打开文件(&Q)…"
 
 msgctxt "ID_FILE_OPENMEDIA"
 msgid "&Open File/URL..."
