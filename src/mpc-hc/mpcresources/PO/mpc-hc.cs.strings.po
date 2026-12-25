@@ -1755,7 +1755,7 @@ msgstr "Uložit vlastní styl"
 
 msgctxt "IDS_CONTENT_EDUCATION_SCIENCE"
 msgid "Education/Science/Factual topics"
-msgstr "Vzdělávání/Věda/Fakta"
+msgstr "Vzdělávání/věda/fakta"
 
 msgctxt "IDS_PPAGEADVANCED_HIDE_WINDOWED"
 msgid "Hides controls and panels also in windowed mode."
