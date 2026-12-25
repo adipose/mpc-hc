@@ -3192,7 +3192,7 @@ msgstr "Zobrazit/skrýt statistiku"
 
 msgctxt "IDS_AG_TOGGLE_STATUS"
 msgid "Toggle Status"
-msgstr "Zobrazit/Skrýt stavový řádek"
+msgstr "Zobrazit/skrýt stavový řádek"
 
 msgctxt "IDS_AG_TOGGLE_SUBRESYNC"
 msgid "Toggle Subresync Bar"
