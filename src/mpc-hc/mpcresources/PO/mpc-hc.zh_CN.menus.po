@@ -528,7 +528,7 @@ msgstr "仅播放视频时(&V)"
 
 msgctxt "ID_VIEW_OPTIONS"
 msgid "&Options..."
-msgstr "选项(&O)..."
+msgstr "选项(&O)…"
 
 msgctxt "POPUP"
 msgid "&Play"
