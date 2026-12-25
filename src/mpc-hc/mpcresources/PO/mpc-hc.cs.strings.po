@@ -2034,7 +2034,7 @@ msgstr "Společnost / politika / ekonomika"
 
 msgctxt "IDS_CONTENT_LEISURE"
 msgid "Leisure hobbies"
-msgstr "Volný čas / Koníčky"
+msgstr "Volný čas / koníčky"
 
 msgctxt "IDS_FILE_RECYCLE"
 msgid "Move to Recycle Bin"
