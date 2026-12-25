@@ -3188,7 +3188,7 @@ msgstr "Zobrazit/skrýt informace"
 
 msgctxt "IDS_AG_TOGGLE_STATS"
 msgid "Toggle Statistics"
-msgstr "Zobrazit/Skrýt statistiku"
+msgstr "Zobrazit/skrýt statistiku"
 
 msgctxt "IDS_AG_TOGGLE_STATUS"
 msgid "Toggle Status"
