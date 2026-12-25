@@ -2060,7 +2060,7 @@ msgid ""
 msgstr ""
 "Během spouštění MPC-HC se vyskytla chyba. Přehrávání DVD nemusí fungovat "
 "správně. Tento problém může být způsoben nekompatibilitou s některými "
-"antivirovými programy ."
+"antivirovými programy."
 
 msgctxt "IDS_PPAGEFULLSCREEN_SHOWNEVER"
 msgid "Never show"
