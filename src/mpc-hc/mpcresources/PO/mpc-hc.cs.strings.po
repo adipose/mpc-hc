@@ -2996,7 +2996,7 @@ msgstr "Zobrazit/skrýt posuvník"
 
 msgctxt "IDS_AG_TOGGLE_CONTROLS"
 msgid "Toggle Controls"
-msgstr "Zobrazit/Skrýt ovládací prvky"
+msgstr "Zobrazit/skrýt ovládací prvky"
 
 msgctxt "IDS_MAINFRM_84"
 msgid "Invalid file name"
