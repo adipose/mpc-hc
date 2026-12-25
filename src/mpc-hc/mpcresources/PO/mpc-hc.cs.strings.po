@@ -3962,7 +3962,7 @@ msgstr "Normalizace: Vypnuto"
 
 msgctxt "IDS_REGAIN_VOLUME"
 msgid "Toggle regain volume"
-msgstr "Zapnout/Vypnout obnovení hlasitosti"
+msgstr "Zapnout/vypnout obnovení hlasitosti"
 
 msgctxt "IDS_OSD_REGAIN_VOLUME_ON"
 msgid "Regain volume: On"
