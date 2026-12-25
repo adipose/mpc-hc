@@ -76,7 +76,7 @@ msgstr "字幕(&U)"
 
 msgctxt "ID_FILE_SUBTITLES_LOAD"
 msgid "&Load Subtitles..."
-msgstr "载入字幕(&L)..."
+msgstr "加载字幕(&L)…"
 
 msgctxt "ID_FILE_SUBTITLES_SAVE"
 msgid "Save S&ubtitles..."
