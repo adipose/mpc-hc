@@ -2010,7 +2010,7 @@ msgstr "Zvýšit rychlost"
 
 msgctxt "IDS_CONTENT_SHOW_GAMESHOW"
 msgid "Show/Game show"
-msgstr "Zábava / Soutěže"
+msgstr "Zábava / soutěže"
 
 msgctxt "IDS_CONTENT_SPORTS"
 msgid "Sports"
