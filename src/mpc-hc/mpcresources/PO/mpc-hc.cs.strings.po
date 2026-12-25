@@ -1413,7 +1413,7 @@ msgstr "Vložit filtr prokládání (blend) v režimu záznamu."
 
 msgctxt "IDS_PLAYLIST_TOGGLE_SHUFFLE"
 msgid "Toggle Playlist Shuffle"
-msgstr "Zapnout/Vypnout náhodné přehrávání"
+msgstr "Zapnout/vypnout náhodné přehrávání"
 
 msgctxt "IDS_AUDIOSHIFT_ONOFF"
 msgid "Toggle Audio Delay"
