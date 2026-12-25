@@ -343,7 +343,7 @@ msgstr "记住画面的平移缩放"
 
 msgctxt "IDD_PPAGEDVD_IDC_STATIC"
 msgid "\"Open DVD/BD\" behavior"
-msgstr "\"打开 DVD/BD\" 行为"
+msgstr "“打开 DVD/BD”行为"
 
 msgctxt "IDD_PPAGEDVD_IDC_RADIO1"
 msgid "Prompt for location"
