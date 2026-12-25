@@ -1954,7 +1954,7 @@ msgstr "Jazyk"
 
 msgctxt "IDD_PPAGETHEME_IDC_STATIC5"
 msgid "Language:"
-msgstr "Jazyk"
+msgstr "Jazyk:"
 
 msgctxt "IDD_PPAGETHEME_IDC_STATIC9"
 msgid "On Screen Display (OSD)"
