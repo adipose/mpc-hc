@@ -84,7 +84,7 @@ msgstr "保存字幕(&U)…"
 
 msgctxt "ID_FILE_SUBTITLES_DOWNLOAD"
 msgid "&Download Subtitles..."
-msgstr "下载字幕(&D)..."
+msgstr "下载字幕(&D)…"
 
 msgctxt "ID_FILE_PROPERTIES"
 msgid "P&roperties"
