@@ -1649,7 +1649,7 @@ msgstr "Otevřít soubor/URL"
 
 msgctxt "IDS_AG_OPEN_DVD"
 msgid "Open DVD/BD"
-msgstr "Otevřít DVD / BD"
+msgstr "Otevřít DVD/BD"
 
 msgctxt "IDS_MAINFRM_POST_SHADERS_FAILED"
 msgid "Failed to set post-resize shaders"
