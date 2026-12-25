@@ -816,4 +816,4 @@ msgstr "捐赠(&D)"
 
 msgctxt "ID_HELP_ABOUT"
 msgid "&About..."
-msgstr "关于(&A)..."
+msgstr "关于(&A)…"
