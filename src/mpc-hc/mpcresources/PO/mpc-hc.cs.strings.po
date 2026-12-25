@@ -1441,7 +1441,7 @@ msgstr "Povolit opravu času snímků"
 
 msgctxt "IDS_AG_TOGGLE_EDITLISTEDITOR"
 msgid "Toggle EDL window"
-msgstr "Zobrazit/Skrýt okno EDL"
+msgstr "Zobrazit/skrýt okno EDL"
 
 msgctxt "IDS_AG_EDL_IN"
 msgid "EDL set In"
