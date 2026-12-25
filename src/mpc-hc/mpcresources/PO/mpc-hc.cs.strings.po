@@ -4462,7 +4462,7 @@ msgstr ""
 "\n"
 "Uživatelské jméno nebo heslo není správné.\n"
 "\n"
-"Nepoužívejte účet z opensubtitles.org"
+"Nepoužívejte účet z opensubtitles.org."
 
 msgctxt "IDS_SUB_AUTODL_IGNORE_TOOLTIP"
 msgid ""
