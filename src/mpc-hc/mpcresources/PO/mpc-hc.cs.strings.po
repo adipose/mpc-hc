@@ -2717,7 +2717,7 @@ msgid ""
 msgstr ""
 "MPC-HC je extrémně nenáročný přehrávač médií s otevřeným zdrojovým kódem pro"
 " Windows. Přehrává všechny běžné formáty video a audio souborů. Je 100% bez "
-"spywaru a reklam. "
+"spywaru a reklam."
 
 msgctxt "IDS_MAINFRM_12"
 msgid "channel"
