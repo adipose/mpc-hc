@@ -36,7 +36,7 @@ msgstr "打开文件/URL(&O)…"
 
 msgctxt "ID_FILE_OPENDVDBD"
 msgid "Open &DVD/BD..."
-msgstr "打开 DVD/BD(&D)..."
+msgstr "打开 DVD/BD(&D)…"
 
 msgctxt "ID_FILE_OPENDEVICE"
 msgid "Open De&vice..."
