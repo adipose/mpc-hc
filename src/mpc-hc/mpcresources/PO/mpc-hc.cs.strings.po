@@ -2357,7 +2357,7 @@ msgstr "Zúžit výšku videa"
 
 msgctxt "IDS_SUBDL_DLG_DOWNLOADING"
 msgid "Downloading [%s] \"%s\""
-msgstr "Stahování [%s] \"%s\""
+msgstr "Stahování [%s] „%s“"
 
 msgctxt "IDS_SUBDL_DLG_PARSING"
 msgid "Parsing list..."
