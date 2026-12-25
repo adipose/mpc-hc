@@ -3938,7 +3938,7 @@ msgstr "Přiblížení: Automaticky"
 
 msgctxt "IDS_CUSTOM_CHANNEL_MAPPING"
 msgid "Toggle custom channel mapping"
-msgstr "Zapnout/Vypnout vlastní přiřazení kanálů"
+msgstr "Zapnout/vypnout vlastní přiřazení kanálů"
 
 msgctxt "IDS_OSD_CUSTOM_CH_MAPPING_ON"
 msgid "Custom channel mapping: On"
