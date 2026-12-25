@@ -3200,11 +3200,11 @@ msgstr "Zobrazit/skrýt panel Subresync"
 
 msgctxt "IDS_AG_TOGGLE_PLAYLIST"
 msgid "Toggle Playlist Bar"
-msgstr "Zobrazit/Skrýt seznam stop"
+msgstr "Zobrazit/skrýt seznam stop"
 
 msgctxt "IDS_AG_TOGGLE_CAPTURE"
 msgid "Toggle Capture Bar"
-msgstr "Zobrazit/Skrýt panel záznamu"
+msgstr "Zobrazit/skrýt panel záznamu"
 
 msgctxt "IDS_AG_TOGGLE_DEBUGSHADERS"
 msgid "Toggle Debug Shaders"
