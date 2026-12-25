@@ -64,7 +64,7 @@ msgstr "保存副本(&S)…"
 
 msgctxt "ID_FILE_SAVE_IMAGE"
 msgid "Save &Image..."
-msgstr "保存图像(&I)..."
+msgstr "保存图像(&I)…"
 
 msgctxt "ID_FILE_SAVE_THUMBNAILS"
 msgid "Save &Thumbnails..."
