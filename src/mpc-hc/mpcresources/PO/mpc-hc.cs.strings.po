@@ -2026,7 +2026,7 @@ msgstr "Hudba / balet / tanec"
 
 msgctxt "IDS_CONTENT_MUSIC_ART_CULTURE"
 msgid "Arts/Culture"
-msgstr "Umění / Kultura"
+msgstr "Umění / kultura"
 
 msgctxt "IDS_CONTENT_SOCIAL_POLITICAL_ECO"
 msgid "Social/Political issues/Economics"
