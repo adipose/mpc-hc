@@ -253,7 +253,7 @@ msgstr "Filmy / dramata"
 
 msgctxt "IDS_CONTENT_NEWS_CURRENTAFFAIRS"
 msgid "News/Current affairs"
-msgstr "Zpravodajství / Události"
+msgstr "Zpravodajství / události"
 
 msgctxt "IDS_SPEED_UNIT_G"
 msgid "GB/s"
