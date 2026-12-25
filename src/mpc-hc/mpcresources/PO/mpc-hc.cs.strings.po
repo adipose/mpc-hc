@@ -2030,7 +2030,7 @@ msgstr "Umění / kultura"
 
 msgctxt "IDS_CONTENT_SOCIAL_POLITICAL_ECO"
 msgid "Social/Political issues/Economics"
-msgstr "Společnost / Politika / Ekonomika"
+msgstr "Společnost / politika / ekonomika"
 
 msgctxt "IDS_CONTENT_LEISURE"
 msgid "Leisure hobbies"
