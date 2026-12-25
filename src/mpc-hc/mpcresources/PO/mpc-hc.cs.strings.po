@@ -2221,7 +2221,7 @@ msgstr "Předchozí soubor"
 
 msgctxt "IDS_MPLAYERC_99"
 msgid "Toggle Direct3D fullscreen"
-msgstr "Zapnout/Vypnout Direct3D fullscreen"
+msgstr "Zapnout/vypnout režim Direct3D na celou obrazovku"
 
 msgctxt "IDS_MPLAYERC_100"
 msgid "Goto Prev Subtitle"
