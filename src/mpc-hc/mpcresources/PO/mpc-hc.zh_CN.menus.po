@@ -44,7 +44,7 @@ msgstr "打开设备(&V)…"
 
 msgctxt "ID_FILE_OPENDIRECTORY"
 msgid "Open Dir&ectory..."
-msgstr "打开目录(&E)..."
+msgstr "打开目录(&E)…"
 
 msgctxt "ID_FILE_OPENDISC"
 msgid "O&pen Disc"
