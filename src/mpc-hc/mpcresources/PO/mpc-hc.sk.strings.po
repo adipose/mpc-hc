@@ -1297,7 +1297,7 @@ msgstr "&Pridať do obľúbených položiek..."
 
 msgctxt "IDS_FAVORITES_ADD_TITLE"
 msgid "Add to Favorites"
-msgstr "Pridať k obľúbeným"
+msgstr "Pridať do obľúbených"
 
 msgctxt "IDS_FAVORITES_ADD_PROMPT"
 msgid ""
