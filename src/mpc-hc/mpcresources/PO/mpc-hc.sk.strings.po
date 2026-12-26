@@ -1293,7 +1293,7 @@ msgstr ""
 
 msgctxt "IDS_FAVORITES_ADD"
 msgid "&Add to Favorites..."
-msgstr "&Pridať medzi obľúbené položky..."
+msgstr "&Pridať k obľúbeným položkám..."
 
 msgctxt "IDS_FAVORITES_ADD_TITLE"
 msgid "Add to Favorites"
