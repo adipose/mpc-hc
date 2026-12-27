@@ -2054,7 +2054,7 @@ msgstr "Měřítko panelu nástrojů:"
 
 msgctxt "IDD_PPAGETOOLBAR_IDC_STATIC"
 msgid "Toolbar Alignment:"
-msgstr "Zarovnání lišty:"
+msgstr "Zarovnání panelu nástrojů:"
 
 msgctxt "IDD_PPAGETOOLBAR_IDC_STATIC"
 msgid "Active Style:"
