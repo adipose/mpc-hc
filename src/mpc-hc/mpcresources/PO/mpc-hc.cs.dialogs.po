@@ -2050,7 +2050,7 @@ msgstr "Styl panelu nástrojů"
 
 msgctxt "IDD_PPAGETOOLBAR_IDC_STATIC3"
 msgid "Toolbar Scale:"
-msgstr "Měřítko nástrojové lišty:"
+msgstr "Měřítko panelu nástrojů:"
 
 msgctxt "IDD_PPAGETOOLBAR_IDC_STATIC"
 msgid "Toolbar Alignment:"
